@@ -1,0 +1,52 @@
+# ---------------------------------------------------------------------------
+# Plantenkwekerij Van Engeland: one canonical URL: https://www.vanengelandbv.be
+# Combell terminates TLS at nginx, so check X-Forwarded-Proto as well as HTTPS.
+# Test after upload: http://, http://www., https:// apex must each give ONE 301.
+# ---------------------------------------------------------------------------
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+  RewriteCond %{HTTPS} off
+  RewriteRule ^ https://www.vanengelandbv.be%{REQUEST_URI} [R=301,L]
+  RewriteCond %{HTTP_HOST} ^vanengelandbv\.be$ [NC]
+  RewriteRule ^ https://www.vanengelandbv.be%{REQUEST_URI} [R=301,L]
+  # /index.html -> /   (also /fr/index.html -> /fr/ and so on)
+  RewriteCond %{THE_REQUEST} \s/((?:fr|en|de)/)?index\.html[\s?] [NC]
+  RewriteRule ^((?:fr|en|de)/)?index\.html$ /$1 [R=301,L]
+
+  # Source folders do not belong online. If they are uploaded by accident, they stay unreachable.
+  RewriteRule ^(src|docs|_ontwerp|\.claude|\.superpowers)(/|$) - [R=404,L]
+  RewriteRule ^OPLEVERING\.md$ - [R=404,L]
+
+  # Pages of the old site (WordPress) -> their new place
+  RewriteRule ^over-ons/?$ /over-ons.html [R=301,L]
+  RewriteRule ^contact/?$ /contact.html [R=301,L]
+  RewriteRule ^documenten/?$ /kwaliteit-en-certificaten.html [R=301,L]
+  RewriteRule ^wp-content/uploads/.*\.pdf$ /kwaliteit-en-certificaten.html [R=301,L]
+</IfModule>
+
+AddDefaultCharset UTF-8
+ErrorDocument 404 /404.html
+
+# ---------------------------------------------------------------------------
+# Security headers + caching
+# ---------------------------------------------------------------------------
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  # Enable only once the redirects above are confirmed on every host variant:
+  # Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains"
+
+  <FilesMatch "\.(webp|jpe?g|png|svg|ico|pdf)$">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
+  # fonts and ?v=-versioned CSS/JS never change under the same URL
+  <FilesMatch "\.(css|js|woff2)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+  <FilesMatch "\.(html|txt|xml|webmanifest)$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+</IfModule>

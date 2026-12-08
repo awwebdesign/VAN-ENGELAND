@@ -1,0 +1,11 @@
+[
+  { "id": "home", "index": true, "pad": { "nl": "index.html", "fr": "fr/index.html", "en": "en/index.html", "de": "de/index.html" } },
+  { "id": "over-ons", "index": true, "pad": { "nl": "over-ons.html", "fr": "fr/a-propos.html", "en": "en/about.html", "de": "de/ueber-uns.html" } },
+  { "id": "teelt", "index": true, "pad": { "nl": "teelt-en-assortiment.html", "fr": "fr/culture-et-assortiment.html", "en": "en/crops-and-range.html", "de": "de/kulturen-und-sortiment.html" } },
+  { "id": "kwaliteit", "index": true, "pad": { "nl": "kwaliteit-en-certificaten.html", "fr": "fr/qualite-et-certificats.html", "en": "en/quality-and-certificates.html", "de": "de/qualitaet-und-zertifikate.html" } },
+  { "id": "vacatures", "index": true, "pad": { "nl": "vacatures.html", "fr": "fr/offres-d-emploi.html", "en": "en/jobs.html", "de": "de/stellenangebote.html" } },
+  { "id": "contact", "index": true, "pad": { "nl": "contact.html", "fr": "fr/contact.html", "en": "en/contact.html", "de": "de/kontakt.html" } },
+  { "id": "privacy", "index": false, "pad": { "nl": "privacy.html", "fr": "fr/confidentialite.html", "en": "en/privacy.html", "de": "de/datenschutz.html" } },
+  { "id": "bedankt", "index": false, "pad": { "nl": "bedankt.html", "fr": "fr/merci.html", "en": "en/thank-you.html", "de": "de/danke.html" } },
+  { "id": "404", "index": false, "pad": { "nl": "404.html" } }
+]

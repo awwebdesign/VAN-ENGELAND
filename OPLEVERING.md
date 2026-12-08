@@ -1,0 +1,70 @@
+# Plantenkwekerij Van Engeland: oplevering
+
+Gebouwd op 8 december 2026. Dit document is voor Axel; het hoort niet bij de site.
+
+## Wat uploaden
+
+De site staat rechtstreeks in de projectmap `VAN ENGELAND`, naast de bronnen. Upload naar de hoofdmap van het domein bij Combell:
+
+- alle bestanden in de hoofdmap: `index.html` en de andere `.html`-pagina's, `style.css`, `style.js`, `contact.php`, `.htaccess` (verborgen bestand), `robots.txt`, `sitemap.xml`, `llms.txt`, `site.webmanifest` en de favicons;
+- de mappen `fr/`, `en/`, `de/`, `img/`, `fonts/` en `documenten/`.
+
+**Niet uploaden:** `src/`, `docs/`, `.claude/`, `.superpowers/`, `_ontwerp/` en `OPLEVERING.md`. De volledige lijst van wat bij de site hoort staat in `.claude/gebouwd.json`. Gaan de bronmappen toch mee, dan maakt `.htaccess` ze onbereikbaar.
+
+Controleer na het uploaden:
+
+1. `http://vanengelandbv.be`, `http://www.vanengelandbv.be` en `https://vanengelandbv.be` geven elk **één** doorverwijzing naar `https://www.vanengelandbv.be/`.
+2. Het contactformulier op elke taal: een echte verzending, een verzending zonder toestemming, en één met JavaScript uit.
+3. De oude adressen `/over-ons/`, `/contact/` en `/documenten/` komen op de nieuwe pagina's uit.
+4. Pas daarna de HSTS-regel in `.htaccess` uit commentaar halen (in `src/vast/.htaccess`, dan opnieuw bouwen).
+
+## Wat hier niet getest kon worden
+
+- **Het contactformulier.** Er staat geen PHP op deze pc. `contact.php` is nagelezen, niet uitgevoerd.
+- **De doorverwijzingen in `.htaccess`.** Die werken alleen op de server.
+- **Snelheidsmeting met PageSpeed Insights.** Kan pas als de site online staat.
+- **Beperkte beweging** is nagebootst door de CSS-regels toe te passen, niet met de echte instelling van het besturingssysteem.
+
+## Nog te bevestigen bij de klant
+
+De lijst staat ook in `src/teksten/gedeeld.json` onder `teBevestigen`.
+
+- **Afzender van het formulier**: het e-mailadres is `info@vanengelandbvba.be` (door Axel bevestigd op 8 dec 2026; staat op elke pagina, in `contact.php` als ontvanger en in `llms.txt`). Het formulier verstuurt wel vanaf `no-reply@vanengelandbv.be`, het domein van de site. Test na het uploaden of die mail aankomt; zo niet, pas `$VAN` aan in `src/contact.php`.
+- **BTW-nummer** BE 0448.077.345 (uit openbare bronnen).
+- **Adres van de site** `https://www.vanengelandbv.be/` (met www).
+- **Rechtsvorm**: staat nergens op de site.
+- **Vacatures**: de lijst is leeg; de pagina toont nu alleen "Spontaan solliciteren".
+- **Vaktermen in de vertalingen**: persblok = *motte pressée* (fr), *soil block* (en), *Erdpresstopf* (de). Laat de klant of een anderstalige teler de pagina's Home en Teelt nalezen.
+- **Logo**: vrijgemaakt uit de JPG van de oude site. Een vectorbestand van de klant is scherper; `favicon.svg` is nu een SVG met een PNG erin.
+- **Tekst bij de procesfoto's** op Teelt en assortiment ("Zo kweken we"): geschreven op basis van de foto's, onder meer "gepilleerd zaad" en "onze eigen plantbakken".
+- **Twee zinnen uit oudere bronnen**: "een aparte afdeling met extra verwarming en belichting" (oude site) en "uitsluitend voor professionele telers" (jouw voorbereiding).
+- **Nieuwe woorden in de voettekst** (fr, en, de): "Pages / Seiten", "Qualité / Quality / Qualität", de zin over het certificaat en "Entreprise familiale depuis 1987 / Family business since 1987 / Familienbetrieb seit 1987". Mee laten nalezen.
+- **Namen van teelten in de vertalingen**: andijvie = scarole (fr), pompoen = potiron (fr), selder = Stangensellerie (de).
+
+## Iets aanpassen
+
+Pas de gebouwde bestanden in de hoofdmap (`index.html`, `style.css`, `style.js`, de mappen `fr/`, `en/`, `de/` ...) nooit rechtstreeks aan: de volgende bouw overschrijft ze. Pas de bron aan in `src/` en bouw opnieuw:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .claude\bouw.ps1
+```
+
+Dat bouwt de site en draait de controle (bestaan alle pagina's, dode links, taalkoppelingen, niets van een ander domein). Bekijken kan via het voorbeeld `van-engeland` (poort 8361), of met Live Server in VS Code op `index.html` in de hoofdmap.
+
+| Wat | Waar |
+|---|---|
+| Een tekst | `src/teksten/nl.json`, `fr.json`, `en.json`, `de.json` (dezelfde sleutel in alle vier; de bouw stopt als er één ontbreekt) |
+| Telefoon, adres, mail, BTW, certificaatgegevens | `src/teksten/gedeeld.json` (mail ook in `src/contact.php` en `src/vast/llms.txt`) |
+| Een vacature toevoegen | In elk taalbestand bij `vac.lijst`: `{ "titel": "…", "soort": "Voltijds", "tekst": "…" }`. Lege lijst `[]` = alleen "Spontaan solliciteren". |
+| Een nieuw certificaat | Pdf in `src/documenten/`, pad en datums in `gedeeld.json` (`certificaat`), de datum in tekst bij `cert.van` en `cert.tot` in de vier taalbestanden, en in `src/vast/llms.txt` |
+| Een foto toevoegen | Nummer en naam in `.claude/fotos.json`, dan `.claude/images.js` starten en `http://localhost:8363/` openen in een browser |
+| Opmaak en gedrag | `src/style.css` en `src/style.js` |
+| Een pagina-opbouw | `src/paginas/<pagina>.js`; kop, menu en voettekst in `src/delen/kader.js` |
+
+## Wat er staat
+
+- 6 pagina's (Home, Over ons, Teelt en assortiment, Kwaliteit en certificaten, Vacatures, Contact) plus privacy en een bedankpagina, in het Nederlands, Frans, Engels en Duits, en één 404.
+- Elke taal heeft eigen adressen, `hreflang` en een eigen vermelding in `sitemap.xml`.
+- Geen cookies, geen analytics, geen bronnen van andere domeinen. Lettertypes en foto's staan lokaal.
+- `robots.txt`, `sitemap.xml`, `llms.txt`, gestructureerde gegevens (bedrijf, veelgestelde vragen, kruimelpad), favicons en een deelafbeelding.
+- Het werkdocument voor Google Bedrijfsprofiel en andere vermeldingen staat in `.claude/vermeldingen.md`.

@@ -1,0 +1,8 @@
+# AI content preferences (https://contentsignals.org/):
+# search + AI answers may use this site (so it can be cited), no model training.
+User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Allow: /
+Disallow: /contact.php
+
+Sitemap: https://www.vanengelandbv.be/sitemap.xml

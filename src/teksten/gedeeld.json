@@ -1,0 +1,42 @@
+{
+  "naam": "Plantenkwekerij Van Engeland",
+  "straat": "Slameuterstraat 9",
+  "postcode": "2861",
+  "gemeente": "Onze-Lieve-Vrouw-Waver",
+  "land": "BE",
+  "tel": "015 76 03 28",
+  "telInt": "+32 15 76 03 28",
+  "telLink": "+3215760328",
+  "mail": "info@vanengelandbvba.be",
+  "btw": "BE 0448.077.345",
+  "kbo": "0448.077.345",
+  "geo": { "lat": 51.049, "lng": 4.572 },
+  "sinds": 1987,
+  "route": "https://www.google.com/maps/dir/?api=1&destination=Slameuterstraat+9%2C+2861+Onze-Lieve-Vrouw-Waver",
+  "certificaat": {
+    "van": "2026-03-24",
+    "tot": "2027-03-23",
+    "ggn": "4052852474009",
+    "nr": "62012",
+    "instelling": "TÜV NORD INTEGRA",
+    "pdf": "/documenten/globalgap-certificaat-geldig-tot-2027-03-23.pdf",
+    "valideer": "https://www.globalgap.org/validate"
+  },
+  "maker": { "naam": "AW Webdesign", "url": "https://www.awwebdesign.be/" },
+  "teelten": [
+    { "id": "sla", "hoofd": true }, { "id": "andijvie", "winter": true }, { "id": "radicchio" }, { "id": "rucola" },
+    { "id": "selder", "winter": true }, { "id": "knolselder" }, { "id": "venkel", "winter": true }, { "id": "paksoi", "winter": true },
+    { "id": "bloemkool" }, { "id": "broccoli" }, { "id": "kool" }, { "id": "courgette" }, { "id": "pompoen" }, { "id": "rodebiet" }, { "id": "peterselie" }
+  ],
+  "teBevestigen": [
+    "Afzender van het formulier no-reply@vanengelandbv.be: het formulier mailt naar info@vanengelandbvba.be (bevestigd door Axel op 8 dec 2026) maar verstuurt vanaf het domein van de site. Na het online zetten testen of die mail aankomt.",
+    "BTW-nummer BE 0448.077.345: uit openbare bronnen (KBO), niet door de klant bevestigd.",
+    "Adres van de site https://www.vanengelandbv.be/ (met www).",
+    "Rechtsvorm: staat nergens op de site. Het certificaat zegt nog 'bvba', de KBO 'besloten vennootschap'.",
+    "Vaktermen in de vertalingen: persblok = motte pressée (fr), soil block (en), Erdpresstopf (de); wintertelen = cultures d'hiver, winter crops, Winterkulturen; opkweek = élever, raise, ziehen.",
+    "Namen van teelten in de vertalingen: andijvie = scarole (fr), endive (en), Endivie (de); pompoen = potiron (fr); selder = Stangensellerie (de).",
+    "Tekst bij de procesfoto's op Teelt en assortiment, geschreven op basis van de foto's: 'We werken onder meer met gepilleerd zaad' en 'De planten vertrekken in onze eigen plantbakken'.",
+    "Uit de oude site, laat de klant nalezen: de wintertelen staan 'in een aparte afdeling met extra verwarming en belichting'.",
+    "Uit Axels voorbereiding, laat de klant nalezen: 'We kweken uitsluitend voor professionele telers' (geen verkoop aan particulieren)."
+  ]
+}
