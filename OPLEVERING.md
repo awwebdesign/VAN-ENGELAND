@@ -61,6 +61,15 @@ Dat bouwt de site en draait de controle (bestaan alle pagina's, dode links, taal
 | Opmaak en gedrag | `src/style.css` en `src/style.js` |
 | Een pagina-opbouw | `src/paginas/<pagina>.js`; kop, menu en voettekst in `src/delen/kader.js` |
 
+## Voorvertoning op GitHub Pages
+
+De repo `awwebdesign/VAN-ENGELAND` zet bij elke push naar `main` een voorvertoning op `https://awwebdesign.github.io/VAN-ENGELAND/` (`.github/workflows/pages.yml`). Eén keer instellen op GitHub: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
+
+- De site zelf vertrekt vanaf de hoofdmap (`/style.css`, `/img/...`), zoals Combell dat nodig heeft. `.claude/pages.js` maakt voor GitHub Pages een kopie waarin alle paden `/VAN-ENGELAND` voor zich krijgen. De bestanden in de projectmap veranderen daar niet door.
+- Elke pagina van de voorvertoning krijgt `noindex`, zodat ze niet in Google komt.
+- Het formulier toont er de melding "Het versturen is niet gelukt": GitHub Pages voert geen PHP uit. De doorverwijzingen uit `.htaccess` werken er ook niet. Beide test je op Combell.
+- `.github/`, `.nojekyll` en `.gitignore` hoeven niet mee naar Combell.
+
 ## Wat er staat
 
 - 6 pagina's (Home, Over ons, Teelt en assortiment, Kwaliteit en certificaten, Vacatures, Contact) plus privacy en een bedankpagina, in het Nederlands, Frans, Engels en Duits, en één 404.
