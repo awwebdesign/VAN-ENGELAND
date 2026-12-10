@@ -18,7 +18,7 @@ const sceneFoto = (c, naam, { alt, klasse = '', pos = '', eerst = false, binnen 
   ${binnen}
 </section>`;
 
-// de vijftien teelten als één zin; wintertelen krijgen een rood puntje
+// de vijftien teelten als één zin; wintertelen staan in het rood, de zin eindigt met "op maat"
 function teeltZin(c) {
   const delen = c.g.teelten.map((x, i) => {
     const naam = c.t(`teelten.${x.id}`);
@@ -28,13 +28,39 @@ function teeltZin(c) {
       : c.esc(tekst);
   });
   const laatste = delen.pop();
-  return `${delen.join(', ')} ${c.esc(c.t('alg.en'))} ${laatste}.`;
+  return `${delen.join(', ')} ${c.esc(c.t('alg.en'))} ${laatste}. <span class="zin-maat">${c.esc(c.t('home.opMaat'))}</span>`;
 }
 
-// de vijftien teelten als lijst met haarlijnen
-const teeltLijst = (c) => `<ul class="lijst" data-opkomst>
-${c.g.teelten.map((x) => `  <li>${c.esc(hoofdletter(c.t(`teelten.${x.id}`)))}${x.hoofd ? `<span>${c.esc(c.t('alg.hoofd'))}</span>` : x.winter ? `<span>${c.esc(c.t('alg.winter'))}</span>` : ''}</li>`).join('\n')}
-</ul>`;
+// de vijftien teelten in drie groepen: hoofdproduct, ook als winterteelt, de rest.
+// Hoe belangrijker, hoe groter. Met fotos (teeltpagina) krijgt het hoofdproduct één grote foto
+// met de naam erover en de twee andere groepen een foto ernaast.
+function teeltGroepen(c, { fotos = false } = {}) {
+  const { t, esc, g } = c;
+  // --n = aantal letters van de langste naam: de opmaak rekent daarmee de lettergrootte uit,
+  // zodat ook lange namen in een andere taal binnen hun kolom blijven
+  const namen = (lijst) => `<ul class="teelten-namen" style="--n:${Math.max(...lijst.map((x) => t(`teelten.${x.id}`).length))}">${lijst.map((x) => `<li>${esc(hoofdletter(t(`teelten.${x.id}`)))}</li>`).join('')}</ul>`;
+  const hoofd = g.teelten.filter((x) => x.hoofd);
+  const winter = g.teelten.filter((x) => x.winter);
+  const rest = g.teelten.filter((x) => !x.hoofd && !x.winter);
+  const beeld = (naam, alt, sizes) => (fotos ? `<figure class="teelten-foto" data-zoom>${c.foto(naam, { alt, sizes })}</figure>` : '');
+  const groep = (klasse, label, tekst, lijst, foto) => `  <div class="teelten-groep teelten-groep--${klasse}" data-opkomst>
+    <div class="teelten-kop"><h3 class="label">${esc(label)}</h3>${tekst ? `<p>${esc(tekst)}</p>` : ''}</div>
+    ${namen(lijst)}${foto ? `\n    ${foto}` : ''}
+  </div>`;
+  const eerste = fotos
+    ? `  <div class="teelten-hoofd">
+    ${beeld('sla-bovenaf', t('home.slaBovenAlt'), '100vw')}
+    <div><h3 class="label">${esc(t('alg.hoofd'))}</h3>${namen(hoofd)}</div>
+    <p>${esc(t('home.slaZin'))}</p>
+  </div>`
+    : groep('hoofd', t('alg.hoofd'), t('home.slaZin'), hoofd, '');
+  const naast = '(max-width: 900px) 100vw, 30vw';
+  return `<div class="teelten${fotos ? ' teelten--fotos' : ''}">
+${eerste}
+${groep('winter', t('alg.ookWinter'), t('alg.winterTekst'), winter, beeld('kiemplantjes', t('teelt.winterFotoAlt'), naast))}
+${groep('rest', t('alg.ookAssortiment'), '', rest, beeld('plantbakken-soorten', t('teelt.restFotoAlt'), naast))}
+</div>`;
+}
 
 // gegevens van het certificaat
 function certRijen(c, volledig = false) {
@@ -55,4 +81,4 @@ const vragen = (c, lijst) => `<div class="vragen" data-opkomst>
 ${lijst.map((x) => `  <details><summary>${c.esc(x.v)}</summary><p>${c.esc(x.a)}</p></details>`).join('\n')}
 </div>`;
 
-module.exports = { hoofdletter, linkPijl, intro, sceneFoto, teeltZin, teeltLijst, certRijen, vragen };
+module.exports = { hoofdletter, linkPijl, intro, sceneFoto, teeltZin, teeltGroepen, certRijen, vragen };

@@ -1,4 +1,4 @@
-const { intro, sceneFoto, teeltLijst, vragen } = require('../delen/stukken.js');
+const { intro, sceneFoto, teeltGroepen, vragen } = require('../delen/stukken.js');
 
 module.exports = (c) => {
   const { t, esc, foto, url } = c;
@@ -27,13 +27,10 @@ ${t('teelt.stappen').map((s, i) => `<section class="om${i % 2 ? ' om--om' : ''}"
 
 <section class="blok">
   <div class="twee">
-    <div>
-      <h2 class="titel-groot" data-opkomst>${esc(t('teelt.assortimentTitel'))}</h2>
-      <div class="maat" style="margin-top:1.75rem" data-opkomst><p>${esc(t('teelt.assortimentTekst'))}</p></div>
-    </div>
-    <figure class="beeld beeld--liggend" data-zoom>${foto('wintertelen', { alt: t('teelt.winterAlt'), sizes: '(max-width: 900px) 100vw, 36vw' })}</figure>
+    <h2 class="titel-groot" data-opkomst>${esc(t('teelt.assortimentTitel'))}</h2>
+    <div class="maat" data-opkomst><p>${esc(t('teelt.assortimentTekst'))}</p><a class="pil" href="${url('contact')}#aanvraag">${esc(t('alg.aanvragen'))}</a></div>
   </div>
-  <div style="margin-top:clamp(2.5rem,6vw,5rem)">${teeltLijst(c)}</div>
+  ${teeltGroepen(c, { fotos: true })}
 </section>
 
 <section class="blok blok--wit">

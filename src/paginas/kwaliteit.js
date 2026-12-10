@@ -1,4 +1,4 @@
-const { intro, teeltLijst, certRijen, linkPijl } = require('../delen/stukken.js');
+const { intro, teeltGroepen, certRijen, linkPijl } = require('../delen/stukken.js');
 
 module.exports = (c) => {
   const { t, esc, foto, g } = c;
@@ -20,7 +20,7 @@ ${intro(c, { label: t('kwal.label'), titel: t('kwal.titel'), tekst: t('kwal.intr
     <h2 class="titel-groot" data-opkomst>${esc(t('kwal.teeltenTitel'))}</h2>
     <div class="maat" data-opkomst><p>${esc(t('kwal.teeltenTekst'))}</p></div>
   </div>
-  <div style="margin-top:clamp(2.5rem,6vw,5rem)">${teeltLijst(c)}</div>
+  ${teeltGroepen(c)}
 </section>
 
 <section class="om">

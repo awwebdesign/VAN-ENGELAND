@@ -1,8 +1,10 @@
 // Home: het blok vertelt het verhaal.
-const { linkPijl, sceneFoto, teeltZin, certRijen, vragen } = require('../delen/stukken.js');
+const { hoofdletter, linkPijl, sceneFoto, teeltZin, certRijen, vragen } = require('../delen/stukken.js');
 
 module.exports = (c) => {
   const { t, esc, foto, url } = c;
+  // de Google-reviews staan in gedeeld.json, in de taal waarin ze geschreven zijn
+  const reviews = c.g.reviews || { lijst: [] };
   const blok = (n, eerst) => foto(`blok-${n}`, { alt: '', sizes: '(max-width: 640px) 64vw, 36vw', eerst, direct: !eerst });
 
   return `
@@ -40,7 +42,7 @@ ${sceneFoto(c, 'serre-slarijen', { alt: t('home.serreAlt'), klasse: 'scene-foto-
 <section class="blok">
   <div class="twee">
     <div>
-      <h2 class="label" data-opkomst>${esc(t('home.teeltTitel'))}</h2>
+      <div class="zin-kop" data-opkomst><h2 class="label">${esc(t('home.teeltTitel'))}</h2><p class="label sleutel">${esc(t('alg.ookWinter'))}</p></div>
       <p class="zin" data-opkomst>${teeltZin(c)}</p>
       <p class="legende" data-opkomst>${esc(t('home.legende'))}</p>
     </div>
@@ -51,7 +53,10 @@ ${sceneFoto(c, 'serre-slarijen', { alt: t('home.serreAlt'), klasse: 'scene-foto-
   </div>
 </section>
 
-${sceneFoto(c, 'sla-dichtbij', { alt: t('home.slaAlt'), klasse: 'scene-foto--laag', pos: '50% 100%', binnen: `<p class="scene-boven titel" data-opkomst>${esc(t('home.slaZin'))}</p>` })}
+${sceneFoto(c, 'sla-dichtbij', { alt: t('home.slaAlt'), klasse: 'scene-foto--laag scene-foto--donker scene-foto--sla', pos: '50% 100%', binnen: `<div class="scene-onder scene-hoofd">
+    <div><p class="label" data-opkomst>${esc(t('alg.hoofd'))}</p><b style="--n:${t('teelten.sla').length}">${esc(hoofdletter(t('teelten.sla')))}</b></div>
+    <p data-opkomst>${esc(t('home.slaZin'))}</p>
+  </div>` })}
 
 <section class="blok">
   <figure class="beeld beeld--breed" data-zoom>${foto('familie', { alt: t('home.famAlt'), sizes: '100vw' })}</figure>
@@ -63,7 +68,22 @@ ${sceneFoto(c, 'sla-dichtbij', { alt: t('home.slaAlt'), klasse: 'scene-foto--laa
     </div>
   </div>
 </section>
-
+${reviews.lijst.length ? `
+<section class="blok blok--wit stemmen">
+  <div class="twee twee--gelijk">
+    <div class="stemmen-score kleef" data-opkomst>
+      <h2 class="label">${esc(t('home.reviewsLabel'))}</h2>
+      <b>${String(reviews.score).replace('.', c.lang === 'en' ? '.' : ',')}<span> / ${reviews.max}</span></b>
+      <p>${esc(t('home.reviewsTekst'))}</p>
+      <p class="dof">${esc(t('home.reviewsStand'))}</p>
+      ${linkPijl(esc(reviews.url), esc(t('home.reviewsLink')), ' rel="noopener"')}
+    </div>
+    <div class="stemmen-lijst" data-opkomst>
+      ${reviews.lijst.map((r) => `<figure><blockquote${c.lang === reviews.taal ? '' : ` lang="${reviews.taal}"`}><p>${esc(r.tekst)}</p></blockquote><figcaption class="label">${esc(r.wie)}</figcaption></figure>`).join('\n      ')}
+    </div>
+  </div>
+</section>
+` : ''}
 <section class="studio">
   <figure class="studio-beeld">${foto('persblokken-zaad', { alt: t('home.kwalAlt'), sizes: '(max-width: 900px) 100vw, 50vw' })}</figure>
   <div class="studio-tekst">

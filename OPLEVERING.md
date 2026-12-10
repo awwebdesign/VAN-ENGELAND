@@ -40,6 +40,10 @@ De lijst staat ook in `src/teksten/gedeeld.json` onder `teBevestigen`.
 - **Twee zinnen uit oudere bronnen**: "een aparte afdeling met extra verwarming en belichting" (oude site) en "uitsluitend voor professionele telers" (jouw voorbereiding).
 - **Nieuwe woorden in de voettekst** (fr, en, de): "Pages / Seiten", "Qualité / Quality / Qualität", de zin over het certificaat en "Entreprise familiale depuis 1987 / Family business since 1987 / Familienbetrieb seit 1987". Mee laten nalezen.
 - **Namen van teelten in de vertalingen**: andijvie = scarole (fr), pompoen = potiron (fr), selder = Stangensellerie (de).
+- **Reviews op de homepage**: de vijf Google-reviews die een tekst hebben, overgenomen op 10 dec 2026, met de score 4,4 op 5. Twee ingrepen in de tekst: de tikfout "groetenplanten" werd "groenteplanten", en de emoji bij "Den beste plantenkwekerij van Vlaanderen" is weggelaten. Laat de klant beslissen of de volledige namen op de site mogen (anders alleen voornaam of initialen).
+- **De score van Google veroudert**: 4,4 en "Stand op 10 december 2026" af en toe nakijken.
+- **Nieuwe woorden bij de teelten en reviews** (fr, en, de): "Ook als winterteelt", "Ook in ons assortiment", "Op maat gekweekt" (*Élevées sur mesure* / *Raised to your specification* / *Nach Ihren Wünschen gezogen*) en de woorden rond de reviews. Mee laten nalezen.
+- **Op maat**: de site zegt "op bestelling, op maat van uw teelt", zonder uit te leggen wat op maat precies inhoudt. Wil de klant dat concreter (eigen zaad, ras, leverdatum), dan zijn zijn woorden nodig.
 
 ## Iets aanpassen
 
@@ -55,6 +59,7 @@ Dat bouwt de site en draait de controle (bestaan alle pagina's, dode links, taal
 |---|---|
 | Een tekst | `src/teksten/nl.json`, `fr.json`, `en.json`, `de.json` (dezelfde sleutel in alle vier; de bouw stopt als er één ontbreekt) |
 | Telefoon, adres, mail, BTW, certificaatgegevens | `src/teksten/gedeeld.json` (mail ook in `src/contact.php` en `src/vast/llms.txt`) |
+| De reviews of de score van Google | `src/teksten/gedeeld.json` onder `reviews` (score, link en de lijst met `tekst` en `wie`); de datum eronder bij `home.reviewsStand` in de vier taalbestanden. Lege lijst `[]` = geen reviews op de homepage. |
 | Een vacature toevoegen | In elk taalbestand bij `vac.lijst`: `{ "titel": "…", "soort": "Voltijds", "tekst": "…" }`. Lege lijst `[]` = alleen "Spontaan solliciteren". |
 | Een nieuw certificaat | Pdf in `src/documenten/`, pad en datums in `gedeeld.json` (`certificaat`), de datum in tekst bij `cert.van` en `cert.tot` in de vier taalbestanden, en in `src/vast/llms.txt` |
 | Een foto toevoegen | Nummer en naam in `.claude/fotos.json`, dan `.claude/images.js` starten en `http://localhost:8363/` openen in een browser |

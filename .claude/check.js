@@ -171,6 +171,27 @@ for (const h of htmls) {
     if (!/<div class="eind-beeld"[^>]*><picture>/.test(voet)) fout(11, h, 'voettekst mist de foto');
   }
 
+  // 12 · teelten en reviews: vijftien teelten in drie groepen, "op maat" zichtbaar, reviews zonder aantal
+  if (/class="lijst"/.test(html)) fout(12, h, 'de oude teeltenlijst staat er nog');
+  if (info.id === 'teelt' || info.id === 'kwaliteit') {
+    const lijsten = [...html.matchAll(/<ul class="teelten-namen"[^>]*>([\s\S]*?)<\/ul>/g)].map((m) => (m[1].match(/<li>/g) || []).length);
+    if (lijsten.join('+') !== '1+4+10') fout(12, h, `teelten staan als ${lijsten.join('+') || 'niets'}, verwacht 1+4+10`);
+    const fotos = (html.match(/<figure class="teelten-foto"/g) || []).length;
+    if (info.id === 'teelt' && fotos !== 3) fout(12, h, `${fotos} foto's bij de teelten, verwacht 3`);
+  }
+  if (info.id === 'teelt' && !new RegExp(`<div class="maat" data-opkomst><p>[^<]+</p><a class="pil" href="[^"]*#aanvraag"`).test(html)) fout(12, h, 'de teelten missen de zin over op maat met de aanvraagknop');
+  if (info.id === 'home') {
+    if (!/<span class="zin-maat">[^<]+<\/span>/.test(html)) fout(12, h, 'de zin met de teelten eindigt niet met "op maat"');
+    if (!/<p class="label sleutel">[^<]+<\/p>/.test(html)) fout(12, h, 'de sleutel voor de wintertelen ontbreekt');
+    if (/scene-boven/.test(html) || !/<div class="scene-onder scene-hoofd">/.test(html)) fout(12, h, 'de sla-scène heeft de nieuwe opbouw niet');
+    const stemmen = (html.match(/<section class="blok blok--wit stemmen">[\s\S]*?<\/section>/) || [''])[0];
+    const aantal = (stemmen.match(/<figure><blockquote[^>]*><p>[^<]+<\/p><\/blockquote><figcaption class="label">[^<]+<\/figcaption><\/figure>/g) || []).length;
+    if (aantal !== 5) fout(12, h, `${aantal} reviews, verwacht 5`);
+    if (/\b16\b/.test(stemmen.replace(/<[^>]+>/g, ' '))) fout(12, h, 'het aantal reviews staat er nog');
+    if (!stemmen.includes('href="https://www.google.com/maps/')) fout(12, h, 'de reviews missen de link naar Google');
+    if (info.lang !== 'nl' && !/<blockquote lang="nl">/.test(stemmen)) fout(12, h, 'de reviews missen lang="nl"');
+  }
+
   // 8 · resten van sjablonen
   const zonderScript = html.replace(/<script[\s\S]*?<\/script>/g, '');
   for (const rest of ['{{', '}}', '{tot}', 'undefined', '[object Object]', 'NaN']) if (zonderScript.includes(rest)) fout(8, h, `bevat "${rest}"`);
@@ -231,7 +252,7 @@ else {
 
 const perNr = {};
 for (const f of fouten) { const nr = f.match(/^\[(\d+)\]/)[1]; perNr[nr] = (perNr[nr] || 0) + 1; }
-const namen = { 1: "pagina's", 2: 'links en bronnen', 3: 'hreflang', 4: 'kop van de pagina', 5: 'andere domeinen', 6: 'afbeeldingen', 7: 'JSON-LD', 8: 'sjabloonresten', 9: 'sitemap en deelafbeelding', 11: 'voettekst', 10: 'kleuren' };
+const namen = { 1: "pagina's", 2: 'links en bronnen', 3: 'hreflang', 4: 'kop van de pagina', 5: 'andere domeinen', 6: 'afbeeldingen', 7: 'JSON-LD', 8: 'sjabloonresten', 9: 'sitemap en deelafbeelding', 11: 'voettekst', 12: 'teelten en reviews', 10: 'kleuren' };
 for (const nr of Object.keys(namen)) console.log(`${perNr[nr] ? 'FOUT' : 'ok  '} ${nr.padStart(2)} · ${namen[nr]}${perNr[nr] ? ` (${perNr[nr]})` : ''}`);
 if (fouten.length) {
   // zelfde fout op veel pagina's: één regel met het aantal

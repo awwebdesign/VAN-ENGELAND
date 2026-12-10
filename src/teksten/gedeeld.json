@@ -28,7 +28,23 @@
     { "id": "selder", "winter": true }, { "id": "knolselder" }, { "id": "venkel", "winter": true }, { "id": "paksoi", "winter": true },
     { "id": "bloemkool" }, { "id": "broccoli" }, { "id": "kool" }, { "id": "courgette" }, { "id": "pompoen" }, { "id": "rodebiet" }, { "id": "peterselie" }
   ],
+  "reviews": {
+    "score": 4.4,
+    "max": 5,
+    "taal": "nl",
+    "url": "https://www.google.com/maps/search/?api=1&query=Van+Engeland+Plantenkwekerij+Slameuterstraat+9+Onze-Lieve-Vrouw-Waver",
+    "lijst": [
+      { "tekst": "Levert kwalitatief hoogwaardige groenteplanten. Goede en snelle service.", "wie": "Marc Huybrechts" },
+      { "tekst": "Den beste plantenkwekerij van Vlaanderen", "wie": "D’Hollander Peter" },
+      { "tekst": "Mooi plantgoed!!", "wie": "Leloup Marc" },
+      { "tekst": "Klasse vriendelijk, ze pompen zelfs je banden op", "wie": "Alex Mossoux" },
+      { "tekst": "Prima plantenkwekerij", "wie": "Ronald Odink" }
+    ]
+  },
   "teBevestigen": [
+    "Reviews op de homepage: de vijf Google-reviews met tekst, overgenomen op 10 dec 2026 (score 4,4 op 5). Twee ingrepen: de tikfout 'groetenplanten' werd 'groenteplanten', en de emoji bij 'Den beste plantenkwekerij van Vlaanderen' is weggelaten. Laat de klant beslissen of de volledige namen op de site mogen.",
+    "De score van Google (4,4) en de datum eronder verouderen: af en toe nakijken en aanpassen in gedeeld.json (reviews.score) en in de vier taalbestanden (home.reviewsStand).",
+    "Nieuwe woorden bij de teelten en reviews in fr, en, de: 'Ook als winterteelt', 'Ook in ons assortiment', 'Op maat gekweekt' (Élevées sur mesure / Raised to your specification / Nach Ihren Wünschen gezogen) en de woorden rond de reviews. Mee laten nalezen.",
     "Afzender van het formulier no-reply@vanengelandbv.be: het formulier mailt naar info@vanengelandbvba.be (bevestigd door Axel op 8 dec 2026) maar verstuurt vanaf het domein van de site. Na het online zetten testen of die mail aankomt.",
     "BTW-nummer BE 0448.077.345: uit openbare bronnen (KBO), niet door de klant bevestigd.",
     "Adres van de site https://www.vanengelandbv.be/ (met www).",

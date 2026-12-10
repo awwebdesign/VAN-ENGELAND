@@ -106,9 +106,9 @@ Zoals `_ontwerp/concept.html`, in deze volgorde:
 1. Opening "Van zaad tot plant" met het groeiende blok (foto's 178, 177, 176, 175, uitgelijnd met de waarden uit het voorbeeld), korte intro, knop "Planten aanvragen" naar het contactformulier.
 2. Uitspraak op foto 151.
 3. De serre: foto 133 met "± 5 ha".
-4. De vijftien teelten als één zin, foto 130, link naar Teelt en assortiment.
-5. Foto 131 met één zin over het hoofdproduct.
-6. Familie: foto 207, link naar Over ons.
+4. De vijftien teelten als één zin, foto 130, link naar Teelt en assortiment. Herzien op 10 dec 2026 (door Axel goedgekeurd als proef): de vier wintertelen staan in het rood in plaats van met een rood stipje erachter (dat las als een drukfout); naast het label staat de sleutel "Ook als winterteelt"; onder de zin staat voluit welke teelten dat zijn; de zin eindigt op een eigen regel met "Op maat gekweekt." (voor de klant heel belangrijk).
+5. Foto 131 met het hoofdproduct. Herzien op 10 dec 2026: witte tekst onderaan op de foto met een donker verloop, label "Hoofdproduct", "Sla" in reuzeletters en de zin ernaast. De zwarte zin bovenaan vond Axel onprofessioneel.
+6. Familie: foto 207, link naar Over ons. Daaronder, toegevoegd op 10 dec 2026: de reviews van Google. Links de score (4,4 / 5) met de datum en een link naar Google, zonder het aantal reviews (keuze van Axel); rechts de vijf reviews die een tekst hebben, met de naam, in de taal waarin ze geschreven zijn. Geen sterren in de gestructureerde gegevens.
 7. Kwaliteit: foto 196 met de certificaatgegevens, link naar Kwaliteit en certificaten.
 8. Veelgestelde vragen: een rustige lijst met haarlijnen, elke vraag openklapbaar (`<details>`), geen kaartjes. Deze scène staat niet in het voorbeeld en komt erbij voor de vindbaarheid (zie hoofdstuk 8).
 9. Voettekst.
@@ -116,7 +116,8 @@ Zoals `_ontwerp/concept.html`, in deze volgorde:
 ### Teelt en assortiment
 - Opening: plantbak van bovenaf (foto 147 of 123) met de paginatitel.
 - "Zo kweken we": het verloop in beeld met de procesfoto's, in de volgorde persen (002), zaaien (048), opkweken in de serre (108 of 144), klaar voor vertrek (024). Korte bijschriften; geen termijnen of technische cijfers die niet bevestigd zijn.
-- Assortiment: sla en sla-alternatieven als hoofdproduct; wintertelen andijvie, selder, venkel en paksoi met extra verwarming en belichting; de volledige lijst van vijftien gecertificeerde teelten.
+- Assortiment, herzien op 10 dec 2026 (door Axel goedgekeurd als proef; samen met het familieverhaal het belangrijkste van de site): titel "Vijftien teelten, op maat gekweekt." met ernaast de zin over op bestelling en op maat en de knop "Planten aanvragen". Daaronder drie groepen, hoe belangrijker hoe groter: het hoofdproduct als één grote foto (130) met "Sla" erover; "Ook als winterteelt" (andijvie, selder, venkel, paksoi) met foto 155; "Ook in ons assortiment" (de tien andere) met foto 152. Een foto per teelt kan niet: uit de bedrijfsfoto's valt niet af te leiden welke teelt erop staat. De lettergrootte rekent met de langste naam, zodat lange namen in een andere taal binnen hun kolom blijven.
+  - Overwogen: de lijst met haarlijnen en kleine labels (te onduidelijk, afgewezen), drie groepen in letters alleen (eerst voorgesteld; Axel vroeg foto's), drie kaarten naast elkaar (leest als sjabloon).
 - Voor welke teeltwijze: vollegrond, glas en hydrocultuur.
 - Veelgestelde vragen over teelt en bestellen, in dezelfde vorm als op de homepage.
 - Afsluiter met link naar contact.
@@ -126,7 +127,7 @@ Zoals `_ontwerp/concept.html`, in deze volgorde:
 - Wat GlobalG.A.P. is, in twee zinnen.
 - Gegevens: geldig van 24 maart 2026 tot 23 maart 2027, GGN 4052852474009, certificaat nr. 62012, TÜV NORD INTEGRA, norm IFA Plants (Plant Propagation Material).
 - Download van de pdf en een link naar https://www.globalgap.org/validate.
-- De vijftien gecertificeerde teelten.
+- De vijftien gecertificeerde teelten, in dezelfde drie groepen als op Teelt en assortiment maar zonder foto's.
 
 ### Over ons
 - Opening: groepsfoto in de serre (212 of 201).
