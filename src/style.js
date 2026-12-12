@@ -152,7 +152,21 @@
         window.requestAnimationFrame(stap);
       });
     }, { threshold: 0.6 });
-    tellers.forEach(function (el) { el.textContent = '0'; tio.observe(el); });
+    // De breedte van het eindgetal blijft gereserveerd (in em, dus ook na het draaien van het scherm):
+    // zo verspringt er tijdens het tellen niets, ook niet de tekst onder het getal.
+    tellers.forEach(function (el) {
+      var zet = function () {
+        var letter = parseFloat(window.getComputedStyle(el).fontSize) || 16;
+        // vaste breedte, cijfers rechts uitgelijnd: een breder tussencijfer (444) loopt naar links uit,
+        // zodat het woord achter het getal niet meeschuift
+        el.style.display = 'inline-flex';
+        el.style.justifyContent = 'flex-end';
+        el.style.width = (el.getBoundingClientRect().width / letter).toFixed(3) + 'em';
+        el.textContent = '0';
+        tio.observe(el);
+      };
+      if (document.fonts && document.fonts.ready) document.fonts.ready.then(zet); else zet();
+    });
   }
 
   /* ---------- contactformulier: versturen zonder herladen ---------- */
