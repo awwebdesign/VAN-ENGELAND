@@ -18,6 +18,19 @@ const sceneFoto = (c, naam, { alt, klasse = '', pos = '', eerst = false, binnen 
   ${binnen}
 </section>`;
 
+// een groot getal op een foto. --n = aantal tekens (voor één regel), --k = de langste helft als het op een smal
+// scherm over twee regels moet: de opmaak rekent daarmee de lettergrootte uit, zodat het altijd past
+function getal(c, tekst, { tel = false } = {}) {
+  const w = tekst.split(' ');
+  let k = tekst.length;
+  for (let i = 1; i < w.length; i++) k = Math.min(k, Math.max(w.slice(0, i).join(' ').length, w.slice(i).join(' ').length));
+  // met tel telt het eerste getal op vanaf nul (style.js); schermlezers krijgen de volledige tekst
+  const binnen = tel
+    ? `<span class="sr">${c.esc(tekst)}</span><span aria-hidden="true">${c.esc(tekst).replace(/\d+/, (n) => `<span data-tel="${n}">${n}</span>`)}</span>`
+    : c.esc(tekst);
+  return `<b style="--n:${tekst.length};--k:${k}">${binnen}</b>`;
+}
+
 // de vijftien teelten als één zin; wintertelen staan in het rood, de zin eindigt met "op maat"
 function teeltZin(c) {
   const delen = c.g.teelten.map((x, i) => {
@@ -81,4 +94,4 @@ const vragen = (c, lijst) => `<div class="vragen" data-opkomst>
 ${lijst.map((x) => `  <details><summary>${c.esc(x.v)}</summary><p>${c.esc(x.a)}</p></details>`).join('\n')}
 </div>`;
 
-module.exports = { hoofdletter, linkPijl, intro, sceneFoto, teeltZin, teeltGroepen, certRijen, vragen };
+module.exports = { hoofdletter, linkPijl, intro, sceneFoto, getal, teeltZin, teeltGroepen, certRijen, vragen };

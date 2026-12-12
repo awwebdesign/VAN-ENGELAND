@@ -1,4 +1,4 @@
-const { intro, sceneFoto, linkPijl } = require('../delen/stukken.js');
+const { intro, sceneFoto, getal, linkPijl } = require('../delen/stukken.js');
 
 module.exports = (c) => {
   const { t, esc, foto, url } = c;
@@ -14,7 +14,7 @@ ${sceneFoto(c, 'familie-serre', { alt: t('over.openingAlt'), klasse: 'scene-foto
 </section>
 
 ${sceneFoto(c, 'serre-overzicht', { alt: t('over.serreAlt'), klasse: 'scene-foto--donker', binnen: `<div class="scene-onder">
-    <b>${esc(t('over.serreGetal'))}</b>
+    ${getal(c, t('over.serreGetal'), { tel: true })}
     <p data-opkomst>${esc(t('over.serreTekst'))}</p>
   </div>` })}
 

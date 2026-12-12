@@ -20,6 +20,7 @@ ${lijst.length ? `
   <div class="twee">
     <h2 class="titel-groot" data-opkomst>${esc(t('vac.spontaanTitel'))}</h2>
     <div class="maat" data-opkomst>
+      ${lijst.length ? '' : `<p>${esc(t('vac.geen'))}</p>`}
       <p>${esc(t('vac.spontaanTekst'))}</p>
       <p><a class="tekstlink" href="tel:${g.telLink}">${tel}</a><br><a class="tekstlink" href="mailto:${g.mail}">${g.mail}</a></p>
       ${linkPijl(url('contact') + '#aanvraag', esc(t('vac.spontaanLink')))}

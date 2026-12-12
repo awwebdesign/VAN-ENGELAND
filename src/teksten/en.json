@@ -92,10 +92,10 @@
     "h1b": "to plant",
     "intro": "Van Engeland plant nursery raises young vegetable plants in soil blocks for professional growers. Since 1987.",
     "stadiaLabel": "From seed to plant in four steps",
-    "stadia": ["Pressed", "Sown", "Germinated", "Ready to plant"],
+    "stadia": ["Sown", "Germinated", "Germinated", "Ready to plant"],
     "uitspraak": "With us, every plant starts in a block of pressed potting soil. Fifteen crops, for open field, greenhouse and hydroponic growing.",
     "serreGetal": "± 5 ha",
-    "serreTekst": "About five hectares of greenhouse in Onze-Lieve-Vrouw-Waver, where every plant grows until it is ready for your farm.",
+    "serreTekst": "About five hectares of greenhouse in Onze-Lieve-Vrouw-Waver. In 2026 we sowed about 150 million plants.",
     "serreAlt": "Rows of young lettuce in the Van Engeland greenhouse",
     "teeltTitel": "Fifteen crops, raised to order",
     "legende": "We also raise endive, celery, fennel and pak choi as winter crops, with extra heating and lighting.",
@@ -125,6 +125,7 @@
       { "v": "Which growing systems are the plants meant for?", "a": "For open-field, greenhouse and hydroponic growing." },
       { "v": "Do you also raise plants in winter?", "a": "Yes. We raise endive, celery, fennel and pak choi as winter crops, in a separate section with extra heating and lighting." },
       { "v": "Do you sell to private customers?", "a": "No. We raise plants for professional growers only." },
+      { "v": "Which countries do you deliver to?", "a": "Our customers are in Belgium, the Netherlands, Germany and Switzerland. Other countries can be discussed: we have also delivered to Slovenia to help a grower out." },
       { "v": "Is Van Engeland certified?", "a": "Yes, we are GlobalG.A.P. certified. The current certificate is valid until 23 March 2027 and can be found on the Quality and certificates page." },
       { "v": "How do I request plants?", "a": "Call +32 15 76 03 28, e-mail info@vanengelandbvba.be or use the contact form. We raise plants to order, tailored to your crop. Prices are available on request." },
       { "v": "Where is the nursery and when is it open?", "a": "Slameuterstraat 9, 2861 Onze-Lieve-Vrouw-Waver, Belgium. Open Monday to Friday from 8am to 12pm and from 1pm to 6pm, and on Saturday from 8am to 12pm. Closed on Sundays and public holidays." }
@@ -144,10 +145,10 @@
     "jaren": [
       { "jaar": "1987", "tekst": "Started on the family’s horticultural farm in Varestraat, Sint-Katelijne-Waver." },
       { "jaar": "1992", "tekst": "Expanded to Slameuterstraat in Onze-Lieve-Vrouw-Waver, where we still grow today." },
-      { "jaar": "Today", "tekst": "A greenhouse of about five hectares, with a separate section with extra heating and lighting for the winter crops." }
+      { "jaar": "Today", "tekst": "A greenhouse of about five hectares, with a separate section with extra heating and lighting for the winter crops. Our customers are in Belgium, the Netherlands, Germany and Switzerland. We have even delivered to Slovenia to help a grower out." }
     ],
-    "serreGetal": "± 5 ha",
-    "serreTekst": "Plants in soil blocks, as far as the eye can see.",
+    "serreGetal": "± 150 million",
+    "serreTekst": "plants sown in 2026.",
     "serreAlt": "The Van Engeland greenhouse full of trays of young plants",
     "mensenTitel": "The people behind the plants.",
     "mensenTekst": "Van Engeland plant nursery is a family business. When you call or visit, you deal with us.",
@@ -165,11 +166,11 @@
     "stappenTitel": "How we grow",
     "stappen": [
       { "titel": "Pressing", "tekst": "Potting soil is compressed into blocks. Each block gets a small dimple for the seed.", "alt": "Freshly pressed blocks of potting soil with a dimple in the middle" },
-      { "titel": "Sowing", "tekst": "The seeder places the seed in every block. We work with pelleted seed, among others.", "alt": "Pelleted seed is poured into the seeder" },
+      { "titel": "Sowing", "tekst": "The seeder places the seed in every block. Lettuce is sown with pelleted seed. For cabbages, pak choi, parsley and other herbs the seed is usually not pelleted; we sow that too.", "alt": "Pelleted seed is poured into the seeder" },
       { "titel": "Raising", "tekst": "The blocks grow in our greenhouse of about five hectares. For the winter crops there is a separate section with extra heating and lighting.", "alt": "Young plants in the greenhouse, as far as the eye can see" },
-      { "titel": "Ready to go", "tekst": "The plants leave in our own trays, ready to be planted out.", "alt": "Stacked white plant trays with the Van Engeland logo, filled with young lettuce plants" }
+      { "titel": "Ready to go", "tekst": "From sowing to delivery, the plants stay in our own trays. On the next delivery, the driver takes the empty trays back.", "alt": "Stacked white plant trays with the Van Engeland logo, filled with young lettuce plants" }
     ],
-    "stadiaAlt": "Four soil blocks side by side: empty, just germinated, small plant and lettuce ready to plant",
+    "stadiaAlt": "Four soil blocks side by side: just sown, germinated, small plant and lettuce ready to plant",
     "assortimentTitel": "Fifteen crops, raised to your specification.",
     "assortimentTekst": "We raise plants to order, tailored to your crop. Prices are available on request.",
     "winterFotoAlt": "Seedlings in soil blocks, seen up close",
@@ -199,6 +200,7 @@
     "openingAlt": "An employee at the conveyor with young plants in the greenhouse",
     "lijstTitel": "Open positions",
     "lijst": [],
+    "geen": "There are no open positions at the moment. An open application is always welcome.",
     "spontaanTitel": "Open application.",
     "spontaanTekst": "Would you like to work with us? Call or e-mail us, or use the contact form. Tell us briefly who you are and what kind of work you are looking for.",
     "spontaanLink": "To the contact form",

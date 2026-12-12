@@ -73,18 +73,36 @@
     return ruimte <= 0 ? 0 : klem(-r.top / ruimte, 0, 1);
   }
 
+  // Het blok volgt de scrollpositie met een kleine vertraging (sNu loopt naar sDoel toe), zodat het
+  // ook bij scrollen in stappen (muiswiel) vloeiend blijft. Elke foto vloeit met een zachte curve in
+  // en blijft daarna even staan; de labels komen één voor één in beeld, elk met zijn eigen balk.
+  var sDoel = 0, sNu = -1, loopt = false;
+  var zacht = function (x) { x = klem(x, 0, 1); return x * x * (3 - 2 * x); };
+  function tekenBlok() {
+    fotos.forEach(function (im, i) { im.style.opacity = i === 0 ? 1 : zacht((sNu - (i - 1) - 0.12) / 0.76).toFixed(3); });
+    stadia.forEach(function (li, i) {
+      li.style.setProperty('--f', klem(sNu - i + 1, 0, 1).toFixed(3));
+      li.classList.toggle('aan', Math.round(sNu) === i);
+      li.classList.toggle('zicht', i === 0 || sNu > i - 1 + 0.02);
+    });
+  }
+  function volgBlok() {
+    var rest = sDoel - sNu;
+    if (Math.abs(rest) < 0.002) { sNu = sDoel; tekenBlok(); loopt = false; return; }
+    sNu += rest * 0.14;
+    tekenBlok();
+    window.requestAnimationFrame(volgBlok);
+  }
+
   var bezig = false;
   function teken() {
     bezig = false;
     kopBij();
     if (rustig) return;
     if (groei) {
-      var s = klem(voortgang(groei) * 3.5, 0, 3);
-      fotos.forEach(function (im, i) { im.style.opacity = i === 0 ? 1 : klem(s - (i - 1), 0, 1); });
-      stadia.forEach(function (li, i) {
-        li.style.setProperty('--f', klem(s - i + 1, 0, 1));
-        li.classList.toggle('aan', Math.round(s) === i);
-      });
+      sDoel = klem(voortgang(groei) * 3.5, 0, 3);
+      if (sNu < 0) { sNu = sDoel; tekenBlok(); }                       // bij het laden: meteen de juiste stand
+      else if (!loopt && sDoel !== sNu) { loopt = true; window.requestAnimationFrame(volgBlok); }
     }
     woordBlokken.forEach(function (b) {
       if (!b.vast) return;
@@ -115,6 +133,26 @@
       items.forEach(function (it) { if (it.isIntersecting) { it.target.classList.add('aan'); io.unobserve(it.target); } });
     }, { rootMargin: '0px 0px -3% 0px' });
     op.forEach(function (el) { io.observe(el); });
+  }
+
+  /* ---------- een getal telt op vanaf nul zodra het in beeld komt ---------- */
+  var tellers = alle('[data-tel]');
+  if (!rustig && tellers.length && 'IntersectionObserver' in window) {
+    var tio = new IntersectionObserver(function (items) {
+      items.forEach(function (it) {
+        if (!it.isIntersecting) return;
+        tio.unobserve(it.target);
+        var el = it.target, doel = parseInt(el.getAttribute('data-tel'), 10), start = null;
+        var stap = function (nu) {
+          if (start === null) start = nu;
+          var p = klem((nu - start) / 1800, 0, 1);
+          el.textContent = Math.round(doel * (1 - Math.pow(1 - p, 3)));   // snel beginnen, rustig eindigen
+          if (p < 1) window.requestAnimationFrame(stap);
+        };
+        window.requestAnimationFrame(stap);
+      });
+    }, { threshold: 0.6 });
+    tellers.forEach(function (el) { el.textContent = '0'; tio.observe(el); });
   }
 
   /* ---------- contactformulier: versturen zonder herladen ---------- */

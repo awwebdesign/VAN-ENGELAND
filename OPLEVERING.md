@@ -27,17 +27,19 @@ Controleer na het uploaden:
 
 ## Nog te bevestigen bij de klant
 
+Bevestigd door Wouter Van Engeland op 12 dec 2026: het btw-nummer, alleen verkoop aan professionele telers, "onze eigen plantbakken", en dat er nu geen vacatures zijn (spontaan solliciteren mag). Die punten staan hieronder niet meer.
+
 De lijst staat ook in `src/teksten/gedeeld.json` onder `teBevestigen`.
 
 - **Afzender van het formulier**: het e-mailadres is `info@vanengelandbvba.be` (door Axel bevestigd op 8 dec 2026; staat op elke pagina, in `contact.php` als ontvanger en in `llms.txt`). Het formulier verstuurt wel vanaf `no-reply@vanengelandbv.be`, het domein van de site. Test na het uploaden of die mail aankomt; zo niet, pas `$VAN` aan in `src/contact.php`.
-- **BTW-nummer** BE 0448.077.345 (uit openbare bronnen).
 - **Adres van de site** `https://www.vanengelandbv.be/` (met www).
 - **Rechtsvorm**: staat nergens op de site.
-- **Vacatures**: de lijst is leeg; de pagina toont nu alleen "Spontaan solliciteren".
+- **Uit de oude site**: "een aparte afdeling met extra verwarming en belichting" voor de wintertelen. Nog niet door de klant nagelezen.
+- **Het derde stadium bij de vier blokken** heet nu "In opkweek" (*En élevage* / *Growing on* / *In Anzucht*). De klant zei dat geperst en gezaaid hetzelfde is, dat de kleinste plantjes gekiemd zijn en de grootste plantklaar. Het woord voor het stadium daartussen heb ik zelf gekozen: laat hem dat nalezen.
+- **Nieuwe zinnen in fr, en, de** na de antwoorden van de klant: gepilleerd zaad, de plantbakken en de chauffeur, 150 miljoen plantjes, de landen en de vraag "In welke landen leveren jullie?". Mee laten nalezen.
+- **150 miljoen plantjes** geldt voor 2026 en staat met dat jaartal op de site. Volgend jaar opnieuw navragen.
 - **Vaktermen in de vertalingen**: persblok = *motte pressée* (fr), *soil block* (en), *Erdpresstopf* (de). Laat de klant of een anderstalige teler de pagina's Home en Teelt nalezen.
 - **Logo**: vrijgemaakt uit de JPG van de oude site. Een vectorbestand van de klant is scherper; `favicon.svg` is nu een SVG met een PNG erin.
-- **Tekst bij de procesfoto's** op Teelt en assortiment ("Zo kweken we"): geschreven op basis van de foto's, onder meer "gepilleerd zaad" en "onze eigen plantbakken".
-- **Twee zinnen uit oudere bronnen**: "een aparte afdeling met extra verwarming en belichting" (oude site) en "uitsluitend voor professionele telers" (jouw voorbereiding).
 - **Nieuwe woorden in de voettekst** (fr, en, de): "Pages / Seiten", "Qualité / Quality / Qualität", de zin over het certificaat en "Entreprise familiale depuis 1987 / Family business since 1987 / Familienbetrieb seit 1987". Mee laten nalezen.
 - **Namen van teelten in de vertalingen**: andijvie = scarole (fr), pompoen = potiron (fr), selder = Stangensellerie (de).
 - **Reviews op de homepage**: de vijf Google-reviews die een tekst hebben, overgenomen op 10 dec 2026, met de score 4,4 op 5. Twee ingrepen in de tekst: de tikfout "groetenplanten" werd "groenteplanten", en de emoji bij "Den beste plantenkwekerij van Vlaanderen" is weggelaten. Laat de klant beslissen of de volledige namen op de site mogen (anders alleen voornaam of initialen).

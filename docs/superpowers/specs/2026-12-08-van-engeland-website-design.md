@@ -217,6 +217,7 @@ Na de bouw wordt Axels eigen werkwijze `seo-geo-klantsite` uitgevoerd. Waar die 
 **Bevestigd** (uit Axels voorbereiding, de oude site of het certificaat)
 - Familiebedrijf, gestart in 1987 in de Varestraat in Sint-Katelijne-Waver, sinds 1992 in de Slameuterstraat 9, 2861 Onze-Lieve-Vrouw-Waver.
 - Serre van ongeveer 5 hectare, teelt in persblok, op maat van de klant.
+- Van de klant zelf (Wouter Van Engeland, mail van 12 dec 2026): het btw-nummer klopt; alleen verkoop aan professionele telers; sla wordt met gepilleerd zaad gezaaid, kool, paksoi, peterselie en andere kruiden meestal niet; de planten blijven van zaaien tot levering in de eigen plantbakken en de chauffeur neemt de lege bakken van de vorige levering mee; geperst en gezaaid is op de blokfoto's hetzelfde, de kleinste plantjes zijn gekiemd en de grootste plantklaar; er zijn nu geen vacatures; in 2026 ongeveer 150 miljoen plantjes gezaaid; klanten in België, Nederland, Duitsland en Zwitserland, andere landen bespreekbaar, ook al geleverd in Slovenië.
 - Hoofdproduct sla en sla-alternatieven, voor vollegrond, glas en hydrocultuur.
 - Wintertelen: andijvie, selder, venkel en paksoi, met extra verwarming en belichting.
 - Klanten zijn professionele telers.

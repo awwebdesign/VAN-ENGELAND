@@ -1,5 +1,5 @@
 // Home: het blok vertelt het verhaal.
-const { hoofdletter, linkPijl, sceneFoto, teeltZin, certRijen, vragen } = require('../delen/stukken.js');
+const { hoofdletter, linkPijl, sceneFoto, getal, teeltZin, certRijen, vragen } = require('../delen/stukken.js');
 
 module.exports = (c) => {
   const { t, esc, foto, url } = c;
@@ -35,7 +35,7 @@ module.exports = (c) => {
 </section>
 
 ${sceneFoto(c, 'serre-slarijen', { alt: t('home.serreAlt'), klasse: 'scene-foto--donker', binnen: `<div class="scene-onder">
-    <b>${esc(t('home.serreGetal'))}</b>
+    ${getal(c, t('home.serreGetal'))}
     <p data-opkomst>${esc(t('home.serreTekst'))}</p>
   </div>` })}
 

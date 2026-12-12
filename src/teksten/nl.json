@@ -92,10 +92,10 @@
     "h1b": "tot plant",
     "intro": "Plantenkwekerij Van Engeland kweekt jonge groenteplanten in persblok voor professionele telers. Sinds 1987.",
     "stadiaLabel": "Van zaad tot plant in vier stappen",
-    "stadia": ["Geperst", "Gezaaid", "Gekiemd", "Plantklaar"],
+    "stadia": ["Gezaaid", "Gekiemd", "Gekiemd", "Plantklaar"],
     "uitspraak": "Elke plant begint bij ons in een blok geperste potgrond. Vijftien teelten, voor vollegrond, glas en hydrocultuur.",
     "serreGetal": "± 5 ha",
-    "serreTekst": "Ongeveer vijf hectare serre in Onze-Lieve-Vrouw-Waver, waar elke plant opgroeit tot ze klaar is voor uw bedrijf.",
+    "serreTekst": "Ongeveer vijf hectare serre in Onze-Lieve-Vrouw-Waver. In 2026 zaaiden we ongeveer 150 miljoen plantjes.",
     "serreAlt": "Rijen jonge sla in de serre van Van Engeland",
     "teeltTitel": "Vijftien teelten, op bestelling gekweekt",
     "legende": "Andijvie, selder, venkel en paksoi kweken we ook als winterteelt, met extra verwarming en belichting.",
@@ -125,6 +125,7 @@
       { "v": "Voor welke teeltwijze zijn de planten bedoeld?", "a": "Voor teelt in vollegrond, onder glas en op hydrocultuur." },
       { "v": "Kweken jullie ook in de winter?", "a": "Ja. Andijvie, selder, venkel en paksoi kweken we als winterteelt, in een aparte afdeling met extra verwarming en belichting." },
       { "v": "Verkopen jullie ook aan particulieren?", "a": "Nee. We kweken uitsluitend voor professionele telers." },
+      { "v": "In welke landen leveren jullie?", "a": "Onze klanten zitten in België, Nederland, Duitsland en Zwitserland. Andere landen zijn bespreekbaar: zo leverden we ook al in Slovenië, om een teler uit de nood te helpen." },
       { "v": "Is Van Engeland gecertificeerd?", "a": "Ja, we zijn GlobalG.A.P.-gecertificeerd. Het huidige certificaat is geldig tot 23 maart 2027 en staat op de pagina Kwaliteit en certificaten." },
       { "v": "Hoe vraag ik planten aan?", "a": "Bel 015 76 03 28, mail naar info@vanengelandbvba.be of gebruik het contactformulier. We kweken op bestelling, op maat van uw teelt. De prijs krijgt u op aanvraag." },
       { "v": "Waar is de kwekerij en wanneer is ze open?", "a": "Slameuterstraat 9, 2861 Onze-Lieve-Vrouw-Waver. Open van maandag tot vrijdag van 8 tot 12 uur en van 13 tot 18 uur, en op zaterdag van 8 tot 12 uur. Gesloten op zon- en feestdagen." }
@@ -144,10 +145,10 @@
     "jaren": [
       { "jaar": "1987", "tekst": "Start op het ouderlijke tuinbouwbedrijf in de Varestraat in Sint-Katelijne-Waver." },
       { "jaar": "1992", "tekst": "Uitbreiding naar de Slameuterstraat in Onze-Lieve-Vrouw-Waver, waar we vandaag nog altijd kweken." },
-      { "jaar": "Vandaag", "tekst": "Een serre van ongeveer vijf hectare, met een aparte afdeling met extra verwarming en belichting voor de wintertelen." }
+      { "jaar": "Vandaag", "tekst": "Een serre van ongeveer vijf hectare, met een aparte afdeling met extra verwarming en belichting voor de wintertelen. Onze klanten zitten in België, Nederland, Duitsland en Zwitserland. Zo leverden we ook al in Slovenië, om een teler even uit de nood te helpen." }
     ],
-    "serreGetal": "± 5 ha",
-    "serreTekst": "Planten in persblok, zo ver u kunt kijken.",
+    "serreGetal": "± 150 miljoen",
+    "serreTekst": "plantjes zaaiden we in 2026.",
     "serreAlt": "De serre van Van Engeland vol plantbakken met jonge planten",
     "mensenTitel": "De mensen achter de planten.",
     "mensenTekst": "Plantenkwekerij Van Engeland is een familiebedrijf. Wie belt of langskomt, komt bij ons terecht.",
@@ -165,11 +166,11 @@
     "stappenTitel": "Zo kweken we",
     "stappen": [
       { "titel": "Persen", "tekst": "Potgrond wordt samengeperst tot blokken. Elk blok krijgt een kuiltje voor het zaad.", "alt": "Pas geperste blokken potgrond met een kuiltje in het midden" },
-      { "titel": "Zaaien", "tekst": "De zaaimachine legt het zaad in elk blok. We werken onder meer met gepilleerd zaad.", "alt": "Gepilleerd zaad wordt in de zaaimachine gegoten" },
+      { "titel": "Zaaien", "tekst": "De zaaimachine legt het zaad in elk blok. Sla zaaien we met gepilleerd zaad. Bij kool, paksoi, peterselie en andere kruiden is het zaad meestal niet gepilleerd; ook dat zaaien we.", "alt": "Gepilleerd zaad wordt in de zaaimachine gegoten" },
       { "titel": "Opkweken", "tekst": "De blokken groeien op in onze serre van ongeveer vijf hectare. Voor de wintertelen is er een aparte afdeling met extra verwarming en belichting.", "alt": "Jonge planten in de serre, zo ver het oog reikt" },
-      { "titel": "Klaar voor vertrek", "tekst": "De planten vertrekken in onze eigen plantbakken, klaar om uit te planten.", "alt": "Gestapelde witte plantbakken met het logo van Van Engeland, gevuld met jonge slaplanten" }
+      { "titel": "Klaar voor vertrek", "tekst": "De planten blijven van het zaaien tot de levering in onze eigen plantbakken. Bij de volgende levering neemt de chauffeur de lege bakken weer mee.", "alt": "Gestapelde witte plantbakken met het logo van Van Engeland, gevuld met jonge slaplanten" }
     ],
-    "stadiaAlt": "Vier persblokken naast elkaar: leeg, pas gekiemd, jong plantje en plantklare sla",
+    "stadiaAlt": "Vier persblokken naast elkaar: pas gezaaid, gekiemd, jong plantje en plantklare sla",
     "assortimentTitel": "Vijftien teelten, op maat gekweekt.",
     "assortimentTekst": "We kweken op bestelling, op maat van uw teelt. De prijs krijgt u op aanvraag.",
     "winterFotoAlt": "Kiemplantjes in persblokken, van dichtbij",
@@ -199,6 +200,7 @@
     "openingAlt": "Een medewerker aan de band met jonge planten in de serre",
     "lijstTitel": "Openstaande vacatures",
     "lijst": [],
+    "geen": "Op dit moment zijn er geen openstaande vacatures. Spontaan solliciteren kan altijd.",
     "spontaanTitel": "Spontaan solliciteren.",
     "spontaanTekst": "Zin om bij ons te werken? Bel of mail ons, of gebruik het contactformulier. Vertel kort wie u bent en welk werk u zoekt.",
     "spontaanLink": "Naar het contactformulier",

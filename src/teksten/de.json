@@ -92,10 +92,10 @@
     "h1b": "zur Pflanze",
     "intro": "Der Jungpflanzenbetrieb Van Engeland zieht Gemüsejungpflanzen im Erdpresstopf für professionelle Gemüsebauern. Seit 1987.",
     "stadiaLabel": "Vom Samen zur Pflanze in vier Schritten",
-    "stadia": ["Gepresst", "Gesät", "Gekeimt", "Pflanzfertig"],
+    "stadia": ["Gesät", "Gekeimt", "Gekeimt", "Pflanzfertig"],
     "uitspraak": "Bei uns beginnt jede Pflanze in einem Topf aus gepresster Erde. Fünfzehn Kulturen, für Freiland, Gewächshaus und Hydrokultur.",
     "serreGetal": "± 5 ha",
-    "serreTekst": "Rund fünf Hektar Gewächshaus in Onze-Lieve-Vrouw-Waver, in dem jede Pflanze heranwächst, bis sie bereit für Ihren Betrieb ist.",
+    "serreTekst": "Rund fünf Hektar Gewächshaus in Onze-Lieve-Vrouw-Waver. 2026 haben wir rund 150 Millionen Pflanzen gesät.",
     "serreAlt": "Reihen junger Salatpflanzen im Gewächshaus von Van Engeland",
     "teeltTitel": "Fünfzehn Kulturen, auf Bestellung gezogen",
     "legende": "Endivie, Stangensellerie, Fenchel und Pak Choi ziehen wir auch als Winterkultur, mit zusätzlicher Heizung und Belichtung.",
@@ -125,6 +125,7 @@
       { "v": "Für welche Anbauweise sind die Pflanzen gedacht?", "a": "Für den Anbau im Freiland, im Gewächshaus und in Hydrokultur." },
       { "v": "Produzieren Sie auch im Winter?", "a": "Ja. Endivie, Stangensellerie, Fenchel und Pak Choi ziehen wir als Winterkultur, in einer eigenen Abteilung mit zusätzlicher Heizung und Belichtung." },
       { "v": "Verkaufen Sie auch an Privatkunden?", "a": "Nein. Wir produzieren ausschließlich für professionelle Gemüsebauern." },
+      { "v": "In welche Länder liefern Sie?", "a": "Unsere Kunden sitzen in Belgien, den Niederlanden, Deutschland und der Schweiz. Andere Länder sind nach Absprache möglich: Wir haben auch schon nach Slowenien geliefert, um einem Gemüsebauern auszuhelfen." },
       { "v": "Ist Van Engeland zertifiziert?", "a": "Ja, wir sind GlobalG.A.P.-zertifiziert. Das aktuelle Zertifikat ist bis 23. März 2027 gültig und steht auf der Seite Qualität und Zertifikate." },
       { "v": "Wie frage ich Pflanzen an?", "a": "Rufen Sie an unter +32 15 76 03 28, schreiben Sie an info@vanengelandbvba.be oder nutzen Sie das Kontaktformular. Wir ziehen auf Bestellung, abgestimmt auf Ihre Kultur. Den Preis nennen wir Ihnen auf Anfrage." },
       { "v": "Wo liegt der Betrieb und wann ist er geöffnet?", "a": "Slameuterstraat 9, 2861 Onze-Lieve-Vrouw-Waver, Belgien. Geöffnet von Montag bis Freitag von 8 bis 12 Uhr und von 13 bis 18 Uhr sowie samstags von 8 bis 12 Uhr. Sonn- und feiertags geschlossen." }
@@ -144,10 +145,10 @@
     "jaren": [
       { "jaar": "1987", "tekst": "Start auf dem elterlichen Gartenbaubetrieb in der Varestraat in Sint-Katelijne-Waver." },
       { "jaar": "1992", "tekst": "Erweiterung in die Slameuterstraat in Onze-Lieve-Vrouw-Waver, wo wir bis heute produzieren." },
-      { "jaar": "Heute", "tekst": "Ein Gewächshaus von rund fünf Hektar, mit einer eigenen Abteilung mit zusätzlicher Heizung und Belichtung für die Winterkulturen." }
+      { "jaar": "Heute", "tekst": "Ein Gewächshaus von rund fünf Hektar, mit einer eigenen Abteilung mit zusätzlicher Heizung und Belichtung für die Winterkulturen. Unsere Kunden sitzen in Belgien, den Niederlanden, Deutschland und der Schweiz. Wir haben sogar schon nach Slowenien geliefert, um einem Gemüsebauern auszuhelfen." }
     ],
-    "serreGetal": "± 5 ha",
-    "serreTekst": "Pflanzen im Erdpresstopf, so weit das Auge reicht.",
+    "serreGetal": "± 150 Millionen",
+    "serreTekst": "Pflanzen haben wir 2026 gesät.",
     "serreAlt": "Das Gewächshaus von Van Engeland voller Kisten mit Jungpflanzen",
     "mensenTitel": "Die Menschen hinter den Pflanzen.",
     "mensenTekst": "Van Engeland ist ein Familienbetrieb. Wer anruft oder vorbeikommt, hat es mit uns zu tun.",
@@ -165,11 +166,11 @@
     "stappenTitel": "So produzieren wir",
     "stappen": [
       { "titel": "Pressen", "tekst": "Die Erde wird zu Töpfen gepresst. Jeder Topf erhält eine kleine Mulde für das Saatgut.", "alt": "Frisch gepresste Erdtöpfe mit einer Mulde in der Mitte" },
-      { "titel": "Säen", "tekst": "Die Sämaschine legt das Saatgut in jeden Topf. Wir arbeiten unter anderem mit pilliertem Saatgut.", "alt": "Pilliertes Saatgut wird in die Sämaschine gefüllt" },
+      { "titel": "Säen", "tekst": "Die Sämaschine legt das Saatgut in jeden Topf. Salat säen wir mit pilliertem Saatgut. Bei Kohl, Pak Choi, Petersilie und anderen Kräutern ist das Saatgut meist nicht pilliert; auch das säen wir.", "alt": "Pilliertes Saatgut wird in die Sämaschine gefüllt" },
       { "titel": "Anziehen", "tekst": "Die Töpfe wachsen in unserem Gewächshaus von rund fünf Hektar heran. Für die Winterkulturen gibt es eine eigene Abteilung mit zusätzlicher Heizung und Belichtung.", "alt": "Jungpflanzen im Gewächshaus, so weit das Auge reicht" },
-      { "titel": "Bereit zur Abfahrt", "tekst": "Die Pflanzen verlassen den Betrieb in unseren eigenen Kisten, fertig zum Auspflanzen.", "alt": "Gestapelte weiße Pflanzkisten mit dem Logo von Van Engeland, gefüllt mit jungen Salatpflanzen" }
+      { "titel": "Bereit zur Abfahrt", "tekst": "Von der Aussaat bis zur Lieferung bleiben die Pflanzen in unseren eigenen Kisten. Bei der nächsten Lieferung nimmt der Fahrer die leeren Kisten wieder mit.", "alt": "Gestapelte weiße Pflanzkisten mit dem Logo von Van Engeland, gefüllt mit jungen Salatpflanzen" }
     ],
-    "stadiaAlt": "Vier Erdpresstöpfe nebeneinander: leer, frisch gekeimt, junges Pflänzchen und pflanzfertiger Salat",
+    "stadiaAlt": "Vier Erdpresstöpfe nebeneinander: frisch gesät, gekeimt, junges Pflänzchen und pflanzfertiger Salat",
     "assortimentTitel": "Fünfzehn Kulturen, nach Ihren Wünschen gezogen.",
     "assortimentTekst": "Wir ziehen auf Bestellung, abgestimmt auf Ihre Kultur. Den Preis nennen wir Ihnen auf Anfrage.",
     "winterFotoAlt": "Keimlinge in Erdpresstöpfen, aus der Nähe",
@@ -199,6 +200,7 @@
     "openingAlt": "Ein Mitarbeiter am Förderband mit Jungpflanzen im Gewächshaus",
     "lijstTitel": "Offene Stellen",
     "lijst": [],
+    "geen": "Derzeit gibt es keine offenen Stellen. Eine Initiativbewerbung ist jederzeit möglich.",
     "spontaanTitel": "Initiativ bewerben.",
     "spontaanTekst": "Sie möchten bei uns arbeiten? Rufen Sie an, schreiben Sie uns oder nutzen Sie das Kontaktformular. Sagen Sie uns kurz, wer Sie sind und welche Arbeit Sie suchen.",
     "spontaanLink": "Zum Kontaktformular",
