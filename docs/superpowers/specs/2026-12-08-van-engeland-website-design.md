@@ -119,6 +119,7 @@ Zoals `_ontwerp/concept.html`, in deze volgorde:
 - Assortiment, herzien op 10 dec 2026 (door Axel goedgekeurd als proef; samen met het familieverhaal het belangrijkste van de site): titel "Vijftien teelten, op maat gekweekt." met ernaast de zin over op bestelling en op maat en de knop "Planten aanvragen". Daaronder drie groepen, hoe belangrijker hoe groter: het hoofdproduct als één grote foto (130) met "Sla" erover; "Ook als winterteelt" (andijvie, selder, venkel, paksoi) met foto 155; "Ook in ons assortiment" (de tien andere) met foto 152. Een foto per teelt kan niet: uit de bedrijfsfoto's valt niet af te leiden welke teelt erop staat. De lettergrootte rekent met de langste naam, zodat lange namen in een andere taal binnen hun kolom blijven.
   - Overwogen: de lijst met haarlijnen en kleine labels (te onduidelijk, afgewezen), drie groepen in letters alleen (eerst voorgesteld; Axel vroeg foto's), drie kaarten naast elkaar (leest als sjabloon).
 - Voor welke teeltwijze: vollegrond, glas en hydrocultuur.
+- Behandeling bij het zaaien (Phytodrip), toegevoegd op 17 dec 2026 en op vraag van Axel dezelfde dag uitgewerkt tot een eigen scène (door hem goedgekeurd als proef): de enige donkere scène op de pagina, met foto 001 (pas geperste blokken met het kuiltje voor het zaad) die in de grondkleur overloopt, het label, "Phytodrip" in reuzeletters, de kernzin in de titelletter, drie regels (tegen, wanneer, middel) en de aanvraagknop. Overwogen: titel met alinea ernaast (stond er eerst, te onopvallend) en foto links met tekst rechts (dat patroon komt op deze pagina al vier keer voor).
 - Veelgestelde vragen over teelt en bestellen, in dezelfde vorm als op de homepage.
 - Afsluiter met link naar contact.
 
@@ -218,6 +219,7 @@ Na de bouw wordt Axels eigen werkwijze `seo-geo-klantsite` uitgevoerd. Waar die 
 - Familiebedrijf, gestart in 1987 in de Varestraat in Sint-Katelijne-Waver, sinds 1992 in de Slameuterstraat 9, 2861 Onze-Lieve-Vrouw-Waver.
 - Serre van ongeveer 5 hectare, teelt in persblok, op maat van de klant.
 - Van de klant zelf (Wouter Van Engeland, mail van 12 dec 2026): het btw-nummer klopt; alleen verkoop aan professionele telers; sla wordt met gepilleerd zaad gezaaid, kool, paksoi, peterselie en andere kruiden meestal niet; de planten blijven van zaaien tot levering in de eigen plantbakken en de chauffeur neemt de lege bakken van de vorige levering mee; geperst en gezaaid is op de blokfoto's hetzelfde, de kleinste plantjes zijn gekiemd en de grootste plantklaar; er zijn nu geen vacatures; in 2026 ongeveer 150 miljoen plantjes gezaaid; klanten in België, Nederland, Duitsland en Zwitserland, andere landen bespreekbaar, ook al geleverd in Slovenië.
+- Feedback van de klant van 17 dec 2026, door Axel toegezegd en verwerkt: het derde stadium bij de blokken heet "Groeien"; "kool" is een verzamelnaam, in het assortiment staat "koolsoorten" (het certificaat splitst het op, daar blijft "kool"); de kwekerij kan veel meer dan de vijftien gecertificeerde teelten opkweken, op vraag van de teler, en de site zegt dus niet meer "vijftien teelten" als omschrijving van het aanbod; "winterteelt" was onduidelijk: alle teelten worden het hele jaar door gekweekt en enkele soorten, zoals andijvie, staan in de wintermaanden in de verwarmde en belichte afdeling, dus de aparte wintergroep en de rode woorden op home zijn weg; de familiefoto's (201, 207, 228) zijn weg, in afwachting van een foto uit de beginjaren; nieuw op de teeltpagina: behandeling tegen bladluis bij het zaaien met Phytodrip (een druppel insecticide bij het zaadje, momenteel Closer), andere behandelingen bespreekbaar.
 - Hoofdproduct sla en sla-alternatieven, voor vollegrond, glas en hydrocultuur.
 - Wintertelen: andijvie, selder, venkel en paksoi, met extra verwarming en belichting.
 - Klanten zijn professionele telers.
@@ -225,7 +227,7 @@ Na de bouw wordt Axels eigen werkwijze `seo-geo-klantsite` uitgevoerd. Waar die 
 - GlobalG.A.P.: zie pagina Kwaliteit en certificaten. Vijftien teelten: sla, andijvie, radicchio, rucola, selder, knolselder, venkel, paksoi, bloemkool, broccoli, kool, courgette, pompoen, rode biet, peterselie.
 
 **Aannames van de bouwer, door Axel te bevestigen bij de klant** (in de teksten gemarkeerd tot ze bevestigd zijn)
-- E-mailadres `info@vanengelandbvba.be` (door Axel bevestigd op 8 dec 2026; eerst stond hier het adres zonder "ba").
+- E-mailadres `info@vanengelandbv.be` (door de klant gevraagd op 17 dec 2026; van 8 tot 17 dec stond hier op vraag van Axel `info@vanengelandbvba.be`; eerst stond hier het adres zonder "ba").
 - BTW-nummer BE 0448.077.345 (uit openbare bronnen).
 - De site komt op `https://www.vanengelandbv.be/`.
 - Er komt geen naam van een contactpersoon op de site zolang de klant daar niet om vraagt (Axels voorbereiding noemt Wouter Van Engeland).

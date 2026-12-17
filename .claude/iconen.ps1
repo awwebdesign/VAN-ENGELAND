@@ -63,12 +63,12 @@ $svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96"><image width
 [IO.File]::WriteAllText((Join-Path $vast 'favicon.svg'), $svg, (New-Object System.Text.UTF8Encoding $false))
 Remove-Item (Join-Path $vast 'favicon-96.png'), (Join-Path $vast 'favicon-48.png')
 
-# --- deelafbeelding 1200 x 630 uit de familiefoto ---
-$foto = [System.Drawing.Image]::FromFile((Join-Path $img 'familie-2000.jpg'))
+# --- deelafbeelding 1200 x 630 uit de foto van de plantbak met het logo (onderkant van de foto, waar het logo staat) ---
+$foto = [System.Drawing.Image]::FromFile((Join-Path $img 'plantbak-logo-2000.jpg'))
 $og = New-Object System.Drawing.Bitmap 1200, 630
 $g = [System.Drawing.Graphics]::FromImage($og); $g.InterpolationMode = 'HighQualityBicubic'
 $bh = $foto.Width * 630 / 1200
-$bron = New-Object System.Drawing.RectangleF 0, ([Math]::Max(0, ($foto.Height - $bh) * 0.25)), $foto.Width, $bh
+$bron = New-Object System.Drawing.RectangleF 0, ([Math]::Max(0, ($foto.Height - $bh) * 1.0)), $foto.Width, $bh
 $g.DrawImage($foto, (New-Object System.Drawing.RectangleF 0, 0, 1200, 630), $bron, [System.Drawing.GraphicsUnit]::Pixel)
 $codec = [System.Drawing.Imaging.ImageCodecInfo]::GetImageEncoders() | Where-Object { $_.MimeType -eq 'image/jpeg' }
 $ep = New-Object System.Drawing.Imaging.EncoderParameters 1

@@ -29,12 +29,17 @@ Controleer na het uploaden:
 
 Bevestigd door Wouter Van Engeland op 12 dec 2026: het btw-nummer, alleen verkoop aan professionele telers, "onze eigen plantbakken", en dat er nu geen vacatures zijn (spontaan solliciteren mag). Die punten staan hieronder niet meer.
 
+Feedback van Wouter Van Engeland van 17 dec 2026, verwerkt: het derde stadium heet "Groeien"; "koolsoorten" is de verzamelnaam in het assortiment (op het certificaat blijft "kool" staan); naast de vijftien gecertificeerde teelten kweekt de kwekerij op vraag nog veel meer; alle teelten het hele jaar door, enkele soorten zoals andijvie staan in de winter in de verwarmde en belichte afdeling; de familiefoto's zijn weg; nieuw stuk over de behandeling tegen bladluis bij het zaaien (Phytodrip, momenteel Closer); het e-mailadres is `info@vanengelandbv.be`.
+
 De lijst staat ook in `src/teksten/gedeeld.json` onder `teBevestigen`.
 
-- **Afzender van het formulier**: het e-mailadres is `info@vanengelandbvba.be` (door Axel bevestigd op 8 dec 2026; staat op elke pagina, in `contact.php` als ontvanger en in `llms.txt`). Het formulier verstuurt wel vanaf `no-reply@vanengelandbv.be`, het domein van de site. Test na het uploaden of die mail aankomt; zo niet, pas `$VAN` aan in `src/contact.php`.
 - **Adres van de site** `https://www.vanengelandbv.be/` (met www).
+- **Formulier**: mailt naar `info@vanengelandbv.be` en verstuurt vanaf `no-reply@vanengelandbv.be`. Na het uploaden testen of die mail aankomt.
+- **Foto's op Over ons en bij "Een familiebedrijf" op home**: de familiefoto's zijn vervangen door foto's van de serre en de plantbakken. De klant zoekt nog een foto uit de beginjaren en denkt na over meer inhoud voor de historiek; die komt er dan bij.
+- **Behandeling bij het zaaien**: het insecticide (Closer) staat er als "momenteel". Navragen als het verandert.
+- **Phytodrip-scène op de teeltpagina**: de foto toont de pas geperste blokken met het kuiltje voor het zaad, niet het druppelen zelf; een foto van Phytodrip zat niet bij de bedrijfsfoto's. Nieuwe woorden in fr, en, de: Tegen / Wanneer / Middel (*Contre, Quand, Produit* / *Against, When, Product* / *Gegen, Wann, Mittel*). Mee laten nalezen.
+- **Nieuwe zinnen in fr, en, de** na de feedback van 17 dec: "het hele jaar door", de koolsoorten, "nog veel meer op vraag van de teler", de behandeling bij het zaaien en het stadium "Groeien" (*En croissance* / *Growing* / *Wachsen*). Mee laten nalezen.
 - **Rechtsvorm**: staat nergens op de site.
-- **Uit de oude site**: "een aparte afdeling met extra verwarming en belichting" voor de wintertelen. Nog niet door de klant nagelezen.
 - **Het derde stadium bij de vier blokken** heet nu "In opkweek" (*En élevage* / *Growing on* / *In Anzucht*). De klant zei dat geperst en gezaaid hetzelfde is, dat de kleinste plantjes gekiemd zijn en de grootste plantklaar. Het woord voor het stadium daartussen heb ik zelf gekozen: laat hem dat nalezen.
 - **Nieuwe zinnen in fr, en, de** na de antwoorden van de klant: gepilleerd zaad, de plantbakken en de chauffeur, 150 miljoen plantjes, de landen en de vraag "In welke landen leveren jullie?". Mee laten nalezen.
 - **150 miljoen plantjes** geldt voor 2026 en staat met dat jaartal op de site. Volgend jaar opnieuw navragen.

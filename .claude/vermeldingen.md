@@ -8,7 +8,7 @@ Claude kan geen accounts aanmaken of links op andere sites plaatsen; dit zijn de
 - Naam: Plantenkwekerij Van Engeland
 - Adres: Slameuterstraat 9, 2861 Onze-Lieve-Vrouw-Waver, België
 - Telefoon: 015 76 03 28 (internationaal +32 15 76 03 28)
-- E-mail: info@vanengelandbvba.be
+- E-mail: info@vanengelandbv.be
 - Website: https://www.vanengelandbv.be/
 - BTW: BE 0448.077.345  (nog te bevestigen door de klant)
 - Openingsuren: maandag tot vrijdag 8u–12u en 13u–18u, zaterdag 8u–12u, zon- en feestdagen gesloten

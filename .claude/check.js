@@ -171,18 +171,18 @@ for (const h of htmls) {
     if (!/<div class="eind-beeld"[^>]*><picture>/.test(voet)) fout(11, h, 'voettekst mist de foto');
   }
 
-  // 12 · teelten en reviews: vijftien teelten in drie groepen, "op maat" zichtbaar, reviews zonder aantal
+  // 12 · teelten en reviews: hoofdproduct en de andere teelten, "op maat" zichtbaar, reviews zonder aantal
   if (/class="lijst"/.test(html)) fout(12, h, 'de oude teeltenlijst staat er nog');
   if (info.id === 'teelt' || info.id === 'kwaliteit') {
     const lijsten = [...html.matchAll(/<ul class="teelten-namen"[^>]*>([\s\S]*?)<\/ul>/g)].map((m) => (m[1].match(/<li>/g) || []).length);
-    if (lijsten.join('+') !== '1+4+10') fout(12, h, `teelten staan als ${lijsten.join('+') || 'niets'}, verwacht 1+4+10`);
+    if (lijsten.join('+') !== '1+14') fout(12, h, `teelten staan als ${lijsten.join('+') || 'niets'}, verwacht 1+14`);
     const fotos = (html.match(/<figure class="teelten-foto"/g) || []).length;
     if (info.id === 'teelt' && fotos !== 3) fout(12, h, `${fotos} foto's bij de teelten, verwacht 3`);
   }
   if (info.id === 'teelt' && !new RegExp(`<div class="maat" data-opkomst><p>[^<]+</p><a class="pil" href="[^"]*#aanvraag"`).test(html)) fout(12, h, 'de teelten missen de zin over op maat met de aanvraagknop');
   if (info.id === 'home') {
     if (!/<span class="zin-maat">[^<]+<\/span>/.test(html)) fout(12, h, 'de zin met de teelten eindigt niet met "op maat"');
-    if (!/<p class="label sleutel">[^<]+<\/p>/.test(html)) fout(12, h, 'de sleutel voor de wintertelen ontbreekt');
+    if (/class="label sleutel"|<span class="w">/.test(html)) fout(12, h, 'de wintertelen staan nog apart aangeduid');
     if (/scene-boven/.test(html) || !/<div class="scene-onder scene-hoofd">/.test(html)) fout(12, h, 'de sla-scène heeft de nieuwe opbouw niet');
     const stemmen = (html.match(/<section class="blok blok--wit stemmen">[\s\S]*?<\/section>/) || [''])[0];
     const aantal = (stemmen.match(/<figure><blockquote[^>]*><p>[^<]+<\/p><\/blockquote><figcaption class="label">[^<]+<\/figcaption><\/figure>/g) || []).length;
@@ -190,6 +190,29 @@ for (const h of htmls) {
     if (/\b16\b/.test(stemmen.replace(/<[^>]+>/g, ' '))) fout(12, h, 'het aantal reviews staat er nog');
     if (!stemmen.includes('href="https://www.google.com/maps/')) fout(12, h, 'de reviews missen de link naar Google');
     if (info.lang !== 'nl' && !/<blockquote lang="nl">/.test(stemmen)) fout(12, h, 'de reviews missen lang="nl"');
+  }
+
+  // 13 · feedback van de klant (17 dec 2026): juist e-mailadres, geen familiefoto's, vier verschillende stadia,
+  //      "het hele jaar door" in plaats van winterteelt, koolsoorten in het assortiment, behandelingen op de teeltpagina
+  if (/vanengelandbvba\.be/.test(html)) fout(13, h, 'het oude e-mailadres (bvba) staat er nog');
+  if (/\/img\/(familie|familie-serre|door-de-serre)-/.test(html)) fout(13, h, 'er staat nog een familiefoto op');
+  for (const lijst of html.matchAll(/<ol class="(?:stadia|band-stappen) label"[^>]*>([\s\S]*?)<\/ol>/g)) {
+    const labels = [...lijst[1].matchAll(/<li>([^<]+)<\/li>/g)].map((m) => m[1]);
+    if (labels.length !== 4 || new Set(labels).size !== 4) fout(13, h, `de vier stadia zijn niet verschillend: ${labels.join(', ')}`);
+  }
+  if (info.id === 'teelt') {
+    if (!/<div class="teelten-groep teelten-groep--jaar"/.test(html)) fout(13, h, 'de rij "het hele jaar door" ontbreekt');
+    // de behandeling bij het zaaien is een eigen scène: foto, naam, kernzin, drie regels en de aanvraagknop
+    const drip = (html.match(/<section class="drip">[\s\S]*?<\/section>/) || [''])[0];
+    if (!drip) fout(13, h, 'de scène over de behandeling bij het zaaien ontbreekt');
+    else {
+      if (!/<figure class="drip-beeld"[^>]*><picture>/.test(drip)) fout(13, h, 'de Phytodrip-scène mist de foto');
+      if (!/<h2 class="drip-naam"[^>]*>Phytodrip<\/h2>/.test(drip)) fout(13, h, 'de Phytodrip-scène mist de naam');
+      if (!/<p class="drip-zin"[^>]*>[^<]+<\/p>/.test(drip)) fout(13, h, 'de Phytodrip-scène mist de kernzin');
+      const rijen = (drip.match(/<div><dt>[^<]+<\/dt><dd>[^<]+<\/dd><\/div>/g) || []).length;
+      if (rijen !== 3) fout(13, h, `${rijen} regels in de Phytodrip-scène, verwacht 3`);
+      if (!/<a class="pil pil--licht" href="[^"]*#aanvraag"/.test(drip)) fout(13, h, 'de Phytodrip-scène mist de aanvraagknop');
+    }
   }
 
   // 8 · resten van sjablonen
@@ -252,7 +275,7 @@ else {
 
 const perNr = {};
 for (const f of fouten) { const nr = f.match(/^\[(\d+)\]/)[1]; perNr[nr] = (perNr[nr] || 0) + 1; }
-const namen = { 1: "pagina's", 2: 'links en bronnen', 3: 'hreflang', 4: 'kop van de pagina', 5: 'andere domeinen', 6: 'afbeeldingen', 7: 'JSON-LD', 8: 'sjabloonresten', 9: 'sitemap en deelafbeelding', 11: 'voettekst', 12: 'teelten en reviews', 10: 'kleuren' };
+const namen = { 1: "pagina's", 2: 'links en bronnen', 3: 'hreflang', 4: 'kop van de pagina', 5: 'andere domeinen', 6: 'afbeeldingen', 7: 'JSON-LD', 8: 'sjabloonresten', 9: 'sitemap en deelafbeelding', 11: 'voettekst', 12: 'teelten en reviews', 13: 'feedback van de klant', 10: 'kleuren' };
 for (const nr of Object.keys(namen)) console.log(`${perNr[nr] ? 'FOUT' : 'ok  '} ${nr.padStart(2)} · ${namen[nr]}${perNr[nr] ? ` (${perNr[nr]})` : ''}`);
 if (fouten.length) {
   // zelfde fout op veel pagina's: één regel met het aantal

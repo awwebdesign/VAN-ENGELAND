@@ -20,7 +20,7 @@ ${intro(c, { label: t('kwal.label'), titel: t('kwal.titel'), tekst: t('kwal.intr
     <h2 class="titel-groot" data-opkomst>${esc(t('kwal.teeltenTitel'))}</h2>
     <div class="maat" data-opkomst><p>${esc(t('kwal.teeltenTekst'))}</p></div>
   </div>
-  ${teeltGroepen(c)}
+  ${teeltGroepen(c, { cert: true })}
 </section>
 
 <section class="om">

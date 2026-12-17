@@ -40,6 +40,24 @@ ${t('teelt.stappen').map((s, i) => `<section class="om${i % 2 ? ' om--om' : ''}"
   </div>
 </section>
 
+<section class="drip">
+  <div class="drip-top">
+    <figure class="drip-beeld" data-zoom>${foto('pers-blokken', { alt: t('teelt.behAlt'), sizes: '100vw' })}</figure>
+    <p class="label" data-opkomst>${esc(t('teelt.behLabel'))}</p>
+    <h2 class="drip-naam" data-opkomst>${esc(t('teelt.behNaam'))}</h2>
+  </div>
+  <div class="drip-onder">
+    <p class="drip-zin" data-opkomst>${esc(t('teelt.behZin'))}</p>
+    <div data-opkomst>
+      <dl class="rijen">
+        ${t('teelt.behRijen').map((r) => `<div><dt>${esc(r.dt)}</dt><dd>${esc(r.dd)}</dd></div>`).join('\n        ')}
+      </dl>
+      <p>${esc(t('teelt.behTekst'))}</p>
+      <a class="pil pil--licht" href="${url('contact')}#aanvraag">${esc(t('alg.aanvragen'))}</a>
+    </div>
+  </div>
+</section>
+
 <section class="blok">
   <div class="twee twee--gelijk">
     <h2 class="titel-groot" data-opkomst>${esc(t('teelt.vragenTitel'))}</h2>

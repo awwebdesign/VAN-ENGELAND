@@ -2,7 +2,7 @@
   "meta": {
     "home": { "titel": "Gemüsejungpflanzen im Presstopf · Van Engeland", "beschrijving": "Van Engeland zieht Gemüsejungpflanzen im Erdpresstopf für professionelle Gemüsebauern. Salat, Salatalternativen und mehr. Seit 1987." },
     "over-ons": { "titel": "Über uns · Familienbetrieb seit 1987 · Van Engeland", "beschrijving": "Familienbetrieb aus Sint-Katelijne-Waver in Belgien. Seit 1987 ziehen wir Gemüsejungpflanzen, heute in einem Gewächshaus von rund 5 Hektar." },
-    "teelt": { "titel": "Kulturen und Sortiment · Jungpflanzen Van Engeland", "beschrijving": "Salat, Endivie, Sellerie, Fenchel, Pak Choi und mehr: fünfzehn Kulturen im Erdpresstopf, für Freiland, Gewächshaus und Hydrokultur." },
+    "teelt": { "titel": "Kulturen und Sortiment · Jungpflanzen Van Engeland", "beschrijving": "Salat, Endivie, Sellerie, Fenchel, Pak Choi, Kohlarten und mehr: Jungpflanzen im Erdpresstopf, nach Ihren Wünschen gezogen, ganzjährig." },
     "kwaliteit": { "titel": "Qualität und Zertifikate · Van Engeland", "beschrijving": "Der Jungpflanzenbetrieb Van Engeland ist GlobalG.A.P.-zertifiziert. Zertifikat, gültig bis 23. März 2027, und die fünfzehn zertifizierten Kulturen." },
     "vacatures": { "titel": "Stellenangebote · Arbeiten bei Van Engeland", "beschrijving": "Arbeiten in einem Gewächshaus von rund 5 Hektar in Belgien? Sehen Sie sich die Stellen bei Van Engeland an oder bewerben Sie sich initiativ." },
     "contact": { "titel": "Kontakt · Jungpflanzen Van Engeland", "beschrijving": "Pflanzen anfragen oder eine Frage? Rufen Sie an unter +32 15 76 03 28, schreiben Sie uns oder nutzen Sie das Formular." },
@@ -48,11 +48,11 @@
   },
   "alg": {
     "en": "und",
-    "winter": "Winterkultur",
     "hoofd": "Hauptprodukt",
-    "ookWinter": "Auch als Winterkultur",
     "ookAssortiment": "Ebenfalls in unserem Sortiment",
-    "winterTekst": "Mit zusätzlicher Heizung und Belichtung.",
+    "jaarLabel": "Das ganze Jahr über",
+    "jaarTekst": "Alle unsere Kulturen ziehen wir das ganze Jahr über. Einige Arten, wie Endivie, stehen in den Wintermonaten in unserer beheizten und belichteten Abteilung.",
+    "koolTekst": "Wir ziehen alle Kohlarten, nach denen Sie fragen.",
     "aanvragen": "Pflanzen anfragen",
     "route": "Anfahrt",
     "gesloten": "Sonn- und feiertags geschlossen"
@@ -69,6 +69,7 @@
     "bloemkool": "Blumenkohl",
     "broccoli": "Brokkoli",
     "kool": "Kohl",
+    "koolsoorten": "Kohlarten",
     "courgette": "Zucchini",
     "pompoen": "Kürbis",
     "rodebiet": "Rote Bete",
@@ -92,13 +93,13 @@
     "h1b": "zur Pflanze",
     "intro": "Der Jungpflanzenbetrieb Van Engeland zieht Gemüsejungpflanzen im Erdpresstopf für professionelle Gemüsebauern. Seit 1987.",
     "stadiaLabel": "Vom Samen zur Pflanze in vier Schritten",
-    "stadia": ["Gesät", "Gekeimt", "Gekeimt", "Pflanzfertig"],
-    "uitspraak": "Bei uns beginnt jede Pflanze in einem Topf aus gepresster Erde. Fünfzehn Kulturen, für Freiland, Gewächshaus und Hydrokultur.",
+    "stadia": ["Gesät", "Gekeimt", "Wachsen", "Pflanzfertig"],
+    "uitspraak": "Bei uns beginnt jede Pflanze in einem Topf aus gepresster Erde. Für Freiland, Gewächshaus und Hydrokultur.",
     "serreGetal": "± 5 ha",
     "serreTekst": "Rund fünf Hektar Gewächshaus in Onze-Lieve-Vrouw-Waver. 2026 haben wir rund 150 Millionen Pflanzen gesät.",
     "serreAlt": "Reihen junger Salatpflanzen im Gewächshaus von Van Engeland",
-    "teeltTitel": "Fünfzehn Kulturen, auf Bestellung gezogen",
-    "legende": "Endivie, Stangensellerie, Fenchel und Pak Choi ziehen wir auch als Winterkultur, mit zusätzlicher Heizung und Belichtung.",
+    "teeltTitel": "Unsere Kulturen, auf Bestellung gezogen",
+    "legende": "Alle unsere Kulturen ziehen wir das ganze Jahr über. Auf Wunsch des Gemüsebauern ziehen wir noch viele weitere.",
     "opMaat": "Nach Ihren Wünschen gezogen.",
     "reviewsLabel": "Bewertungen auf Google",
     "reviewsTekst": "Durchschnittliche Bewertung auf Google.",
@@ -111,7 +112,7 @@
     "famTitel": "Ein Familienbetrieb, seit 1987.",
     "famTekst": "Begonnen hat alles auf dem elterlichen Gartenbaubetrieb in der Varestraat in Sint-Katelijne-Waver. Seit 1992 produzieren wir in der Slameuterstraat in Onze-Lieve-Vrouw-Waver.",
     "famLink": "Unsere Geschichte",
-    "famAlt": "Fünf Menschen von Van Engeland im Gewächshaus, jeder mit einem Erdpresstopf mit einer jungen Salatpflanze in den Händen",
+    "famAlt": "Kiste von Van Engeland mit jungen Salatpflanzen im Gewächshaus",
     "kwalLabel": "Qualität",
     "kwalTitel": "Zertifiziert nach GlobalG.A.P.",
     "kwalLink": "Qualität und Zertifikate",
@@ -121,31 +122,31 @@
   },
   "vragen": {
     "home": [
-      { "v": "Welche Pflanzen zieht Van Engeland?", "a": "Salat und Salatalternativen sind unser Hauptprodukt. Außerdem ziehen wir Endivie, Radicchio, Rucola, Stangensellerie, Knollensellerie, Fenchel, Pak Choi, Blumenkohl, Brokkoli, Kohl, Zucchini, Kürbis, Rote Bete und Petersilie." },
+      { "v": "Welche Pflanzen zieht Van Engeland?", "a": "Salat und Salatalternativen sind unser Hauptprodukt. Außerdem ziehen wir Endivie, Radicchio, Rucola, Stangensellerie, Knollensellerie, Fenchel, Pak Choi, Blumenkohl, Brokkoli, Kohlarten, Zucchini, Kürbis, Rote Bete und Petersilie. Auf Wunsch des Gemüsebauern ziehen wir noch viele weitere." },
       { "v": "Für welche Anbauweise sind die Pflanzen gedacht?", "a": "Für den Anbau im Freiland, im Gewächshaus und in Hydrokultur." },
-      { "v": "Produzieren Sie auch im Winter?", "a": "Ja. Endivie, Stangensellerie, Fenchel und Pak Choi ziehen wir als Winterkultur, in einer eigenen Abteilung mit zusätzlicher Heizung und Belichtung." },
+      { "v": "Produzieren Sie auch im Winter?", "a": "Ja. Alle unsere Kulturen ziehen wir das ganze Jahr über. Einige Arten, wie Endivie, stehen in den Wintermonaten in unserer beheizten und belichteten Abteilung." },
       { "v": "Verkaufen Sie auch an Privatkunden?", "a": "Nein. Wir produzieren ausschließlich für professionelle Gemüsebauern." },
       { "v": "In welche Länder liefern Sie?", "a": "Unsere Kunden sitzen in Belgien, den Niederlanden, Deutschland und der Schweiz. Andere Länder sind nach Absprache möglich: Wir haben auch schon nach Slowenien geliefert, um einem Gemüsebauern auszuhelfen." },
       { "v": "Ist Van Engeland zertifiziert?", "a": "Ja, wir sind GlobalG.A.P.-zertifiziert. Das aktuelle Zertifikat ist bis 23. März 2027 gültig und steht auf der Seite Qualität und Zertifikate." },
-      { "v": "Wie frage ich Pflanzen an?", "a": "Rufen Sie an unter +32 15 76 03 28, schreiben Sie an info@vanengelandbvba.be oder nutzen Sie das Kontaktformular. Wir ziehen auf Bestellung, abgestimmt auf Ihre Kultur. Den Preis nennen wir Ihnen auf Anfrage." },
+      { "v": "Wie frage ich Pflanzen an?", "a": "Rufen Sie an unter +32 15 76 03 28, schreiben Sie an info@vanengelandbv.be oder nutzen Sie das Kontaktformular. Wir ziehen auf Bestellung, abgestimmt auf Ihre Kultur. Den Preis nennen wir Ihnen auf Anfrage." },
       { "v": "Wo liegt der Betrieb und wann ist er geöffnet?", "a": "Slameuterstraat 9, 2861 Onze-Lieve-Vrouw-Waver, Belgien. Geöffnet von Montag bis Freitag von 8 bis 12 Uhr und von 13 bis 18 Uhr sowie samstags von 8 bis 12 Uhr. Sonn- und feiertags geschlossen." }
     ],
     "teelt": [
       { "v": "Was ist ein Erdpresstopf?", "a": "Ein kleiner Block aus gepresster Erde, in dem der Samen keimt und zur Jungpflanze heranwächst. Die Pflanze wird samt Topf ausgepflanzt." },
       { "v": "Produzieren Sie auf Bestellung?", "a": "Ja. Wir ziehen auf Bestellung und nach den Wünschen des Kunden." },
-      { "v": "Welche Kulturen sind vom GlobalG.A.P.-Zertifikat abgedeckt?", "a": "Alle fünfzehn: Salat, Endivie, Radicchio, Rucola, Stangensellerie, Knollensellerie, Fenchel, Pak Choi, Blumenkohl, Brokkoli, Kohl, Zucchini, Kürbis, Rote Bete und Petersilie." },
-      { "v": "Welche Pflanzen ziehen Sie als Winterkultur?", "a": "Endivie, Stangensellerie, Fenchel und Pak Choi, in einer eigenen Abteilung mit zusätzlicher Heizung und Belichtung." }
+      { "v": "Welche Kulturen sind vom GlobalG.A.P.-Zertifikat abgedeckt?", "a": "Diese fünfzehn: Salat, Endivie, Radicchio, Rucola, Stangensellerie, Knollensellerie, Fenchel, Pak Choi, Blumenkohl, Brokkoli, Kohl, Zucchini, Kürbis, Rote Bete und Petersilie. Wir ziehen auch andere Kulturen, sie fallen aber nicht unter das Zertifikat." },
+      { "v": "Produzieren Sie das ganze Jahr über?", "a": "Ja. Alle unsere Kulturen ziehen wir das ganze Jahr über. Einige Arten, wie Endivie, stehen in den Wintermonaten in unserer beheizten und belichteten Abteilung." }
     ]
   },
   "over": {
     "label": "Über uns",
     "titel": "Ein Familienbetrieb, seit 1987.",
     "intro": "Der Jungpflanzenbetrieb Van Engeland zieht Gemüsejungpflanzen für professionelle Gemüsebauern. Was auf dem elterlichen Gartenbaubetrieb begann, ist heute ein Gewächshaus von rund fünf Hektar.",
-    "openingAlt": "Fünf Menschen von Van Engeland zwischen den Pflanzkisten im Gewächshaus",
+    "openingAlt": "Das Gewächshaus von Van Engeland mit Pflanzkisten, so weit das Auge reicht",
     "jaren": [
       { "jaar": "1987", "tekst": "Start auf dem elterlichen Gartenbaubetrieb in der Varestraat in Sint-Katelijne-Waver." },
       { "jaar": "1992", "tekst": "Erweiterung in die Slameuterstraat in Onze-Lieve-Vrouw-Waver, wo wir bis heute produzieren." },
-      { "jaar": "Heute", "tekst": "Ein Gewächshaus von rund fünf Hektar, mit einer eigenen Abteilung mit zusätzlicher Heizung und Belichtung für die Winterkulturen. Unsere Kunden sitzen in Belgien, den Niederlanden, Deutschland und der Schweiz. Wir haben sogar schon nach Slowenien geliefert, um einem Gemüsebauern auszuhelfen." }
+      { "jaar": "Heute", "tekst": "Ein Gewächshaus von rund fünf Hektar, mit einer eigenen Abteilung mit zusätzlicher Heizung und Belichtung für die Wintermonate. Unsere Kunden sitzen in Belgien, den Niederlanden, Deutschland und der Schweiz. Wir haben sogar schon nach Slowenien geliefert, um einem Gemüsebauern auszuhelfen." }
     ],
     "serreGetal": "± 150 Millionen",
     "serreTekst": "Pflanzen haben wir 2026 gesät.",
@@ -156,7 +157,7 @@
     "bezoekTitel": "Besuchen Sie uns in Onze-Lieve-Vrouw-Waver.",
     "bezoekTekst": "Sie finden uns in der Slameuterstraat 9. Wir haben von Montag bis Freitag von 8 bis 12 Uhr und von 13 bis 18 Uhr geöffnet, samstags von 8 bis 12 Uhr.",
     "bezoekLink": "Kontakt und Anfahrt",
-    "bezoekAlt": "Zwei Menschen von Van Engeland gehen zwischen den Pflanzkisten durch das Gewächshaus"
+    "bezoekAlt": "Kisten mit Jungpflanzen auf dem Band, dahinter gestapelte Kisten"
   },
   "teelt": {
     "label": "Kulturen und Sortiment",
@@ -167,12 +168,18 @@
     "stappen": [
       { "titel": "Pressen", "tekst": "Die Erde wird zu Töpfen gepresst. Jeder Topf erhält eine kleine Mulde für das Saatgut.", "alt": "Frisch gepresste Erdtöpfe mit einer Mulde in der Mitte" },
       { "titel": "Säen", "tekst": "Die Sämaschine legt das Saatgut in jeden Topf. Salat säen wir mit pilliertem Saatgut. Bei Kohl, Pak Choi, Petersilie und anderen Kräutern ist das Saatgut meist nicht pilliert; auch das säen wir.", "alt": "Pilliertes Saatgut wird in die Sämaschine gefüllt" },
-      { "titel": "Anziehen", "tekst": "Die Töpfe wachsen in unserem Gewächshaus von rund fünf Hektar heran. Für die Winterkulturen gibt es eine eigene Abteilung mit zusätzlicher Heizung und Belichtung.", "alt": "Jungpflanzen im Gewächshaus, so weit das Auge reicht" },
+      { "titel": "Anziehen", "tekst": "Die Töpfe wachsen in unserem Gewächshaus von rund fünf Hektar heran. In den Wintermonaten stehen einige Arten, wie Endivie, in einer eigenen Abteilung mit zusätzlicher Heizung und Belichtung.", "alt": "Jungpflanzen im Gewächshaus, so weit das Auge reicht" },
       { "titel": "Bereit zur Abfahrt", "tekst": "Von der Aussaat bis zur Lieferung bleiben die Pflanzen in unseren eigenen Kisten. Bei der nächsten Lieferung nimmt der Fahrer die leeren Kisten wieder mit.", "alt": "Gestapelte weiße Pflanzkisten mit dem Logo von Van Engeland, gefüllt mit jungen Salatpflanzen" }
     ],
     "stadiaAlt": "Vier Erdpresstöpfe nebeneinander: frisch gesät, gekeimt, junges Pflänzchen und pflanzfertiger Salat",
-    "assortimentTitel": "Fünfzehn Kulturen, nach Ihren Wünschen gezogen.",
-    "assortimentTekst": "Wir ziehen auf Bestellung, abgestimmt auf Ihre Kultur. Den Preis nennen wir Ihnen auf Anfrage.",
+    "assortimentTitel": "Unsere Kulturen, nach Ihren Wünschen gezogen.",
+    "assortimentTekst": "Wir ziehen auf Bestellung, abgestimmt auf Ihre Kultur. Neben den fünfzehn GlobalG.A.P.-zertifizierten Kulturen ziehen wir auf Wunsch des Gemüsebauern noch viele weitere. Den Preis nennen wir Ihnen auf Anfrage.",
+    "behLabel": "Behandlung bei der Aussaat",
+    "behNaam": "Phytodrip",
+    "behZin": "Während der Aussaat wird ein Tropfen Insektizid zum Saatkorn gegeben.",
+    "behRijen": [{ "dt": "Gegen", "dd": "Blattläuse" }, { "dt": "Wann", "dd": "Während der Aussaat" }, { "dt": "Mittel", "dd": "Derzeit Closer" }],
+    "behTekst": "Weitere Behandlungen sind jederzeit besprechbar: Wir prüfen dann, ob sie machbar und zulässig sind.",
+    "behAlt": "Frisch gepresste Erdpresstöpfe in der Presse, jeder mit einer Mulde für das Saatkorn",
     "winterFotoAlt": "Keimlinge in Erdpresstöpfen, aus der Nähe",
     "restFotoAlt": "Kisten mit verschiedenen Jungpflanzen nebeneinander",
     "wijzeTitel": "Freiland. Gewächshaus. Hydrokultur.",
@@ -188,7 +195,7 @@
     "openingAlt": "Vier Erdpresstöpfe mit jungen Salatpflanzen in verschiedenen Stadien, von oben gesehen",
     "certTitel": "Das Zertifikat",
     "teeltenTitel": "Fünfzehn zertifizierte Kulturen.",
-    "teeltenTekst": "Das Zertifikat gilt für unseren Betrieb in der Slameuterstraat in Onze-Lieve-Vrouw-Waver und für diese fünfzehn Kulturen.",
+    "teeltenTekst": "Das Zertifikat gilt für unseren Betrieb in der Slameuterstraat in Onze-Lieve-Vrouw-Waver und für diese fünfzehn Kulturen. Wir ziehen auch andere Kulturen, sie fallen aber nicht unter das Zertifikat.",
     "serreTitel": "Qualität beginnt im Gewächshaus.",
     "serreTekst": "Das Audit findet vor Ort statt, in unserem Betrieb. Das Zertifikat wird jedes Jahr erneuert.",
     "serreAlt": "Ein Mitarbeiter von Van Engeland kontrolliert die Jungpflanzen im Gewächshaus"
@@ -227,7 +234,7 @@
     "toestemmingLink": "Datenschutzerklärung",
     "verstuur": "Senden",
     "bezig": "Wird gesendet…",
-    "fout": "Die Nachricht konnte nicht gesendet werden. Rufen Sie uns an unter +32 15 76 03 28 oder schreiben Sie an info@vanengelandbvba.be.",
+    "fout": "Die Nachricht konnte nicht gesendet werden. Rufen Sie uns an unter +32 15 76 03 28 oder schreiben Sie an info@vanengelandbv.be.",
     "beeldAlt": "Ein Lkw des Jungpflanzenbetriebs Van Engeland auf der Straße"
   },
   "bedankt": {
@@ -244,12 +251,12 @@
     "titel": "Datenschutz",
     "bijgewerkt": "Zuletzt aktualisiert am 8. Dezember 2026.",
     "delen": [
-      { "kop": "Wer verarbeitet Ihre Daten?", "tekst": ["Plantenkwekerij Van Engeland, Slameuterstraat 9, 2861 Onze-Lieve-Vrouw-Waver, Belgien, ist für die Verarbeitung Ihrer Daten verantwortlich. Sie erreichen uns unter +32 15 76 03 28 oder über info@vanengelandbvba.be."] },
+      { "kop": "Wer verarbeitet Ihre Daten?", "tekst": ["Plantenkwekerij Van Engeland, Slameuterstraat 9, 2861 Onze-Lieve-Vrouw-Waver, Belgien, ist für die Verarbeitung Ihrer Daten verantwortlich. Sie erreichen uns unter +32 15 76 03 28 oder über info@vanengelandbv.be."] },
       { "kop": "Welche Daten und wofür?", "tekst": ["Wenn Sie das Kontaktformular ausfüllen, erhalten wir Ihren Namen, Ihre E-Mail-Adresse und Ihre Nachricht sowie den Namen Ihres Betriebs und Ihre Telefonnummer, falls Sie diese angeben. Wir verwenden diese Daten nur, um Ihre Frage zu beantworten und Ihre Anfrage zu bearbeiten.", "Wenn Sie uns anrufen oder schreiben, verwenden wir Ihre Daten auf dieselbe Weise."] },
       { "kop": "Wie lange bewahren wir sie auf?", "tekst": ["Wir bewahren Ihre Nachricht nicht länger auf, als für die Bearbeitung Ihrer Anfrage nötig ist. Werden Sie Kunde, bewahren wir die Daten für die Dauer der Zusammenarbeit auf und danach so lange, wie es das Gesetz verlangt."] },
       { "kop": "Mit wem teilen wir sie?", "tekst": ["Wir verkaufen Ihre Daten nie. Sie werden nur an die Dienstleister weitergegeben, die für den Betrieb der Website und für unsere Antwort nötig sind, etwa unseren Hosting- und E-Mail-Anbieter."] },
       { "kop": "Cookies", "tekst": ["Diese Website setzt keine Cookies und verwendet weder Analysewerkzeuge noch eingebundene Dienste Dritter."] },
-      { "kop": "Ihre Rechte", "tekst": ["Sie können Ihre Daten einsehen, berichtigen oder löschen lassen und ihrer Verwendung widersprechen. Schreiben Sie dazu an info@vanengelandbvba.be.", "Sind Sie mit unserem Umgang mit Ihren Daten nicht einverstanden, können Sie Beschwerde bei der belgischen Datenschutzbehörde einlegen (www.datenschutzbehorde.be)."] },
+      { "kop": "Ihre Rechte", "tekst": ["Sie können Ihre Daten einsehen, berichtigen oder löschen lassen und ihrer Verwendung widersprechen. Schreiben Sie dazu an info@vanengelandbv.be.", "Sind Sie mit unserem Umgang mit Ihren Daten nicht einverstanden, können Sie Beschwerde bei der belgischen Datenschutzbehörde einlegen (www.datenschutzbehorde.be)."] },
       { "kop": "Änderungen", "tekst": ["Diese Erklärung kann angepasst werden. Das Datum oben zeigt die letzte Änderung."] }
     ]
   }

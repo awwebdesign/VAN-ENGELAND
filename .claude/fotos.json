@@ -7,11 +7,8 @@
   "serre-slarijen": 133,
   "sla-bovenaf": 130,
   "sla-dichtbij": 131,
-  "familie": 207,
   "persblokken-zaad": 196,
-  "familie-serre": 201,
   "serre-overzicht": 144,
-  "door-de-serre": 228,
   "plantbak-sla": 147,
   "persen": 2,
   "zaaien": 48,
@@ -25,5 +22,9 @@
   "stapelen": 44,
   "straat": 41,
   "kiemplantjes": 155,
-  "plantbakken-soorten": 152
+  "plantbakken-soorten": 152,
+  "plantbak-logo": 149,
+  "serre-breed": 113,
+  "band-met-planten": 153,
+  "pers-blokken": 1
 }

@@ -42,7 +42,7 @@ ${sceneFoto(c, 'serre-slarijen', { alt: t('home.serreAlt'), klasse: 'scene-foto-
 <section class="blok">
   <div class="twee">
     <div>
-      <div class="zin-kop" data-opkomst><h2 class="label">${esc(t('home.teeltTitel'))}</h2><p class="label sleutel">${esc(t('alg.ookWinter'))}</p></div>
+      <h2 class="label" data-opkomst>${esc(t('home.teeltTitel'))}</h2>
       <p class="zin" data-opkomst>${teeltZin(c)}</p>
       <p class="legende" data-opkomst>${esc(t('home.legende'))}</p>
     </div>
@@ -59,7 +59,7 @@ ${sceneFoto(c, 'sla-dichtbij', { alt: t('home.slaAlt'), klasse: 'scene-foto--laa
   </div>` })}
 
 <section class="blok">
-  <figure class="beeld beeld--breed" data-zoom>${foto('familie', { alt: t('home.famAlt'), sizes: '100vw' })}</figure>
+  <figure class="beeld beeld--breed" data-zoom style="--pos:50% 100%;--pos-smal:100% 60%">${foto('plantbak-logo', { alt: t('home.famAlt'), sizes: '100vw' })}</figure>
   <div class="twee" style="margin-top:clamp(2rem,4vw,3.5rem)">
     <h2 class="titel-groot" data-opkomst>${esc(t('home.famTitel'))}</h2>
     <div class="maat" data-opkomst>

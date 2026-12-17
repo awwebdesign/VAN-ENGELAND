@@ -7,7 +7,7 @@
   "tel": "015 76 03 28",
   "telInt": "+32 15 76 03 28",
   "telLink": "+3215760328",
-  "mail": "info@vanengelandbvba.be",
+  "mail": "info@vanengelandbv.be",
   "btw": "BE 0448.077.345",
   "kbo": "0448.077.345",
   "geo": { "lat": 51.049, "lng": 4.572 },
@@ -24,9 +24,9 @@
   },
   "maker": { "naam": "AW Webdesign", "url": "https://www.awwebdesign.be/" },
   "teelten": [
-    { "id": "sla", "hoofd": true }, { "id": "andijvie", "winter": true }, { "id": "radicchio" }, { "id": "rucola" },
-    { "id": "selder", "winter": true }, { "id": "knolselder" }, { "id": "venkel", "winter": true }, { "id": "paksoi", "winter": true },
-    { "id": "bloemkool" }, { "id": "broccoli" }, { "id": "kool" }, { "id": "courgette" }, { "id": "pompoen" }, { "id": "rodebiet" }, { "id": "peterselie" }
+    { "id": "sla", "hoofd": true }, { "id": "andijvie" }, { "id": "radicchio" }, { "id": "rucola" },
+    { "id": "selder" }, { "id": "knolselder" }, { "id": "venkel" }, { "id": "paksoi" },
+    { "id": "bloemkool" }, { "id": "broccoli" }, { "id": "kool", "assortiment": "koolsoorten" }, { "id": "courgette" }, { "id": "pompoen" }, { "id": "rodebiet" }, { "id": "peterselie" }
   ],
   "reviews": {
     "score": 4.4,
@@ -42,15 +42,19 @@
     ]
   },
   "teBevestigen": [
+    "Feedback van Wouter Van Engeland (17 dec 2026) verwerkt: derde stadium 'Groeien'; 'koolsoorten' als verzamelnaam; meer teelten dan de vijftien gecertificeerde, op vraag; alle teelten het hele jaar door, enkele soorten zoals andijvie in de winter in de verwarmde en belichte afdeling; familiefoto's weg; behandeling tegen bladluis (Phytodrip, momenteel Closer); e-mailadres info@vanengelandbv.be.",
+    "Behandeling bij het zaaien: het insecticide (Closer) staat er als 'momenteel'. Navragen als het verandert.",
+    "Phytodrip-scène op de teeltpagina: de foto toont de pas geperste blokken met het kuiltje voor het zaad, niet het druppelen zelf. Nieuwe woorden in fr, en, de: Tegen / Wanneer / Middel. Mee laten nalezen.",
+    "De klant zoekt nog een foto uit de beginjaren en denkt na over meer inhoud voor de historiek op Over ons. Tot dan staan daar serrefoto's in plaats van de familiefoto's.",
+    "Nieuwe zinnen in fr, en, de na de feedback van 17 dec: 'het hele jaar door', de koolsoorten, 'nog veel meer op vraag van de teler', de behandeling bij het zaaien en het stadium 'Groeien' (En croissance / Growing / Wachsen). Mee laten nalezen.",
+    "Het formulier mailt naar en verstuurt vanaf het domein vanengelandbv.be (info@ en no-reply@). Na het online zetten testen of die mail aankomt.",
     "Reviews op de homepage: de vijf Google-reviews met tekst, overgenomen op 10 dec 2026 (score 4,4 op 5). Twee ingrepen: de tikfout 'groetenplanten' werd 'groenteplanten', en de emoji bij 'Den beste plantenkwekerij van Vlaanderen' is weggelaten. Laat de klant beslissen of de volledige namen op de site mogen.",
     "De score van Google (4,4) en de datum eronder verouderen: af en toe nakijken en aanpassen in gedeeld.json (reviews.score) en in de vier taalbestanden (home.reviewsStand).",
     "Nieuwe woorden bij de teelten en reviews in fr, en, de: 'Ook als winterteelt', 'Ook in ons assortiment', 'Op maat gekweekt' (Élevées sur mesure / Raised to your specification / Nach Ihren Wünschen gezogen) en de woorden rond de reviews. Mee laten nalezen.",
-    "Afzender van het formulier no-reply@vanengelandbv.be: het formulier mailt naar info@vanengelandbvba.be (bevestigd door Axel op 8 dec 2026) maar verstuurt vanaf het domein van de site. Na het online zetten testen of die mail aankomt.",
     "Adres van de site https://www.vanengelandbv.be/ (met www).",
     "Rechtsvorm: staat nergens op de site. Het certificaat zegt nog 'bvba', de KBO 'besloten vennootschap'.",
     "Vaktermen in de vertalingen: persblok = motte pressée (fr), soil block (en), Erdpresstopf (de); wintertelen = cultures d'hiver, winter crops, Winterkulturen; opkweek = élever, raise, ziehen.",
     "Namen van teelten in de vertalingen: andijvie = scarole (fr), endive (en), Endivie (de); pompoen = potiron (fr); selder = Stangensellerie (de).",
-    "Uit de oude site, laat de klant nalezen: de wintertelen staan 'in een aparte afdeling met extra verwarming en belichting'.",
     "Bevestigd door Wouter Van Engeland op 12 dec 2026: het btw-nummer, alleen verkoop aan professionele telers, 'onze eigen plantbakken', en dat er nu geen vacatures zijn (spontaan solliciteren mag).",
     "Nieuwe zinnen in fr, en, de na de antwoorden van de klant: over gepilleerd zaad, de plantbakken en de chauffeur, 150 miljoen plantjes in 2026, de landen van de klanten en de vraag 'In welke landen leveren jullie?'. Mee laten nalezen.",
     "Het cijfer '150 miljoen plantjes' geldt voor 2026 en staat met dat jaartal op de site. Volgend jaar opnieuw navragen."

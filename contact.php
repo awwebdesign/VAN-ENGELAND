@@ -16,7 +16,7 @@
  */
 
 /* ---------------- instellingen ---------------- */
-$NAAR     = 'info@vanengelandbvba.be';
+$NAAR     = 'info@vanengelandbv.be';
 $VAN      = 'no-reply@vanengelandbv.be';
 $VAN_NAAM = 'Website Van Engeland';
 /* ---------------------------------------------- */
@@ -25,7 +25,7 @@ $TEKST = [
     'nl' => [
         'goed'     => 'Bedankt. Uw bericht is verstuurd, we nemen zo snel mogelijk contact met u op.',
         'velden'   => 'Vul uw naam, een geldig e-mailadres en uw bericht in, en vink de toestemming aan.',
-        'versturen'=> 'Het versturen is niet gelukt. Bel ons op 015 76 03 28 of mail naar info@vanengelandbvba.be.',
+        'versturen'=> 'Het versturen is niet gelukt. Bel ons op 015 76 03 28 of mail naar info@vanengelandbv.be.',
         'bedankt'  => '/bedankt.html',
         'contact'  => '/contact.html',
         'terug'    => 'Terug naar het formulier',
@@ -34,7 +34,7 @@ $TEKST = [
     'fr' => [
         'goed'     => 'Merci. Votre message a été envoyé, nous vous recontactons dès que possible.',
         'velden'   => 'Indiquez votre nom, une adresse e-mail valable et votre message, et cochez la case d’accord.',
-        'versturen'=> 'L’envoi n’a pas abouti. Appelez-nous au +32 15 76 03 28 ou écrivez à info@vanengelandbvba.be.',
+        'versturen'=> 'L’envoi n’a pas abouti. Appelez-nous au +32 15 76 03 28 ou écrivez à info@vanengelandbv.be.',
         'bedankt'  => '/fr/merci.html',
         'contact'  => '/fr/contact.html',
         'terug'    => 'Retour au formulaire',
@@ -43,7 +43,7 @@ $TEKST = [
     'en' => [
         'goed'     => 'Thank you. Your message has been sent and we will get back to you as soon as possible.',
         'velden'   => 'Please enter your name, a valid e-mail address and your message, and tick the consent box.',
-        'versturen'=> 'Your message could not be sent. Call us on +32 15 76 03 28 or e-mail info@vanengelandbvba.be.',
+        'versturen'=> 'Your message could not be sent. Call us on +32 15 76 03 28 or e-mail info@vanengelandbv.be.',
         'bedankt'  => '/en/thank-you.html',
         'contact'  => '/en/contact.html',
         'terug'    => 'Back to the form',
@@ -52,7 +52,7 @@ $TEKST = [
     'de' => [
         'goed'     => 'Vielen Dank. Ihre Nachricht wurde gesendet, wir melden uns so schnell wie möglich.',
         'velden'   => 'Bitte geben Sie Ihren Namen, eine gültige E-Mail-Adresse und Ihre Nachricht an und stimmen Sie der Verwendung Ihrer Daten zu.',
-        'versturen'=> 'Die Nachricht konnte nicht gesendet werden. Rufen Sie uns an unter +32 15 76 03 28 oder schreiben Sie an info@vanengelandbvba.be.',
+        'versturen'=> 'Die Nachricht konnte nicht gesendet werden. Rufen Sie uns an unter +32 15 76 03 28 oder schreiben Sie an info@vanengelandbv.be.',
         'bedankt'  => '/de/danke.html',
         'contact'  => '/de/kontakt.html',
         'terug'    => 'Zurück zum Formular',
